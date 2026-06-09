@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-04-28T11:41:47.992619",
+  "cached_at": "2026-05-15T16:57:16.119039",
   "data": [
     {
       "name": "Museum Huta Bolon Simanindo",
@@ -133,7 +133,7 @@
       "source": "osm"
     },
     {
-      "name": "Simanindo viewpoint",
+      "name": "Ferry to Simanindo including vehicles",
       "rating": 4.0,
       "lat": 2.798298,
       "lng": 98.788545,
@@ -1299,8 +1299,8 @@
         "cloudy"
       ],
       "category_tags": [
-        "waterfall",
-        "nature"
+        "nature",
+        "waterfall"
       ],
       "image": "/images/placeholder-nature.jpg",
       "osm_id": 5151150423,
@@ -1451,8 +1451,8 @@
         "light_rain"
       ],
       "category_tags": [
-        "history",
-        "cultural"
+        "cultural",
+        "history"
       ],
       "image": "/images/placeholder-cultural.jpg",
       "osm_id": 332702456,

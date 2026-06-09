@@ -118,7 +118,7 @@ def _fetch_nearby_hotels_osm(lat, lng, radius_km=10):
         response = requests.post(
             OVERPASS_URL,
             data={"data": query},
-            timeout=35,
+            timeout=12,
             headers={"User-Agent": "TobaAI/1.0"}
         )
         response.raise_for_status()

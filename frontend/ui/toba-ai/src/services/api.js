@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:8000";
+const API_BASE = "http://localhost:8001";
 
 function getUserId() {
   let userId = localStorage.getItem("toba_user_id");
@@ -206,4 +206,3 @@ export async function getRoute(startCoords, endCoords) {
     }
   }
 }
-

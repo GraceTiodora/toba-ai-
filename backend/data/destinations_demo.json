@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Parapat",
+    "lat": -2.123,
+    "lon": 98.123,
+    "crowd": 92,
+    "weather": "light rain",
+    "umkm": 85,
+    "travel_time_min": 130,
+    "travel_time": "2 Jam 10 Menit"
+  },
+  {
+    "name": "Tongging",
+    "lat": -2.300,
+    "lon": 98.300,
+    "crowd": 42,
+    "weather": "partly cloudy",
+    "umkm": 60,
+    "travel_time_min": 105,
+    "travel_time": "1 Jam 45 Menit"
+  },
+  {
+    "name": "Balige",
+    "lat": -2.400,
+    "lon": 98.200,
+    "crowd": 55,
+    "weather": "clear",
+    "umkm": 55,
+    "travel_time_min": 110,
+    "travel_time": "1 Jam 50 Menit"
+  }
+]

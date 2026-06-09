@@ -78,10 +78,41 @@ def get_selected_destination(user_id):
     return None
 
 
-def clear_selected_destination(user_id):
-    """Clear the selected destination for a user."""
+def get_user_preference(user_id, key, default=None):
+    """Get a single user preference value."""
+    memory = load_memory()
+    user_mem = memory.get(user_id, {})
+    if isinstance(user_mem, dict):
+        return user_mem.get("preferences", {}).get(key, default)
+    return default
+
+
+def set_user_preference(user_id, key, value):
+    """Set a single user preference value."""
+    memory = load_memory()
+    if user_id not in memory or not isinstance(memory[user_id], dict):
+        memory[user_id] = {
+            "history": [],
+            "preferences": {},
+            "selected_destinations": []
+        }
+
+    if "preferences" not in memory[user_id] or not isinstance(memory[user_id]["preferences"], dict):
+        memory[user_id]["preferences"] = {}
+
+    memory[user_id]["preferences"][key] = value
+    save_memory(memory)
+
+
+def clear_user_preference(user_id, key):
+    """Clear a single user preference value."""
     memory = load_memory()
     if user_id in memory and isinstance(memory[user_id], dict):
-        memory[user_id].get("preferences", {}).pop("selected_destination", None)
+        memory[user_id].get("preferences", {}).pop(key, None)
         save_memory(memory)
+
+
+def clear_selected_destination(user_id):
+    """Clear the selected destination for a user."""
+    clear_user_preference(user_id, "selected_destination")
 

@@ -56,9 +56,50 @@
       "rekomendasi wisata di danau tob a",
       "Pilih Sibea",
       "car rekomendasi wisata di sekitaran danau toba",
-      "Pilih Sipinsur"
+      "Pilih Sipinsur",
+      "Buat itinerary 2 hari di Samosir dengan budget Rp 1 juta, hindari tempat ramai",
+      "Buat itinerary 2 hari di Samosir dengan budget Rp 1 juta, hindari tempat ramai",
+      "Buat itinerary 2 hari di Samosir dengan budget Rp 1 juta",
+      "Buat itinerary 2 hari di Samosir dengan budget Rp 1 juta",
+      "Buat itinerary 3 hari di Samosir, budget Rp 2 juta, preferensi alam dan budaya",
+      "Buat itinerary 3 hari 2 malam ke Samosir, budget Rp 2 juta, preferensi: alam & budaya, hindari ramai",
+      "Buat itinerary 3 hari 2 malam ke Samosir, budget Rp 2 juta, preferensi alam & budaya, hindari ramai",
+      "Buat itinerary 3 hari 2 malam ke Samosir, budget Rp 2 juta, preferensi alam & budaya, hindari ramai",
+      "Buat itinerary 3 hari 2 malam ke Samosir, budget Rp 2 juta, preferensi alam & budaya, hindari ramai",
+      "Buat itinerary 3 hari 2 malam ke Samosir, budget Rp 2 juta, preferensi alam & budaya, hindari ramai",
+      "",
+      "",
+      "",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "rekomendasi wisata di danau toba",
+      "rekomendasi wisata di danau toba",
+      "rekomendasi wisata di danau toba",
+      "rute ke Sibea"
     ],
-    "preferences": {}
+    "preferences": {
+      "selected_destination": {
+        "name": "Air Terjun Sipisopiso",
+        "lat": 2.58,
+        "lng": 98.785,
+        "type": "nature",
+        "area": "Tobasa",
+        "rating": 4.7,
+        "description": "Air terjun tertinggi dengan pemandangan menakjubkan"
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 19:20:26.007317"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 19:21:13.790783"
+      }
+    ]
   },
   "user_4vdm091p": {
     "history": [
@@ -153,47 +194,102 @@
       "Pilih Batu Hobon",
       "wisata di samosir",
       "Pilih Patung Sigale Gale",
-      "Pilih Patung Sigale Gale"
+      "Pilih Patung Sigale Gale",
+      "hi",
+      "hi",
+      "rekomendasi wisata toba",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "rekomendasi wisata didanau toba",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "rekomendasi wisata toba",
+      "rekomendasi wisata toba",
+      "Pilih Bolon Simanindo",
+      "Pilih Bolon Simanindo",
+      "rekomendasi wisata sekitar danau toba ",
+      "Pilih Museum Huta Bolon Simanindo",
+      "Pilih Museum Huta Bolon Simanindo",
+      "rekomendasi wisata danau toba",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "rekomendasi wisata sekitar danau toba",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "Cari rumah makan sekitar",
+      "Cari penginapan sekitar",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Kebun Teh Bah Butong",
+      "Pilih Kebun Teh Bah Butong",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Aek Natonang",
+      "Pilih Aek Natonang",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "huta ginjang",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "\u201cBuat itinerary 3 hari 2 malam, budget 2 juta Aek Natonang"
     ],
     "preferences": {
       "selected_destination": {
-        "rank": 2,
-        "name": "Patung Sigale Gale",
+        "rank": 3,
+        "name": "Aek Natonang",
         "type": "nature",
-        "rating": 4.1,
-        "lat": 2.651854,
-        "lng": 98.860899,
-        "score": 0.766,
-        "reason": "Rating tinggi (4.1); Cuaca Cloudy cocok untuk nature; Tingkat keramaian nyaman",
-        "weather_note": "Cloudy, 24.5\u00b0C \u2014 masih nyaman",
-        "crowd_note": "Sedang (trend: naik) \u2014 sekarang atau sore hari",
+        "rating": 3.8,
+        "lat": 2.560289,
+        "lng": 98.886167,
+        "score": 0.803,
+        "reason": "Rating tinggi (3.8); Cuaca Sunny cocok untuk nature; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 28.7\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
         "weather": {
-          "location": "Patung Sigale Gale",
-          "area": "Simalungun",
-          "temperature": 24.5,
-          "condition": "Cloudy",
-          "time_of_day": "morning",
-          "humidity": 74,
-          "wind_speed": 17,
+          "location": "Aek Natonang",
+          "area": "Toba Samosir",
+          "temperature": 28.7,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 76,
+          "wind_speed": 7,
           "source": "fallback"
         },
         "crowd": {
-          "location": "Patung Sigale Gale",
-          "score": 0.51,
+          "location": "Aek Natonang",
+          "score": 0.44,
           "level": "sedang",
-          "trend": "naik",
+          "trend": "stabil",
           "best_time": "sekarang atau sore hari",
           "confidence": "medium",
           "data_source_note": "Estimasi berdasarkan waktu & baseline",
-          "heuristic_score": 0.51,
+          "heuristic_score": 0.44,
           "mobile_score": null,
           "sample_size": null
         },
-        "area": "Simalungun",
+        "area": "Toba Samosir",
         "accessibility": 0.5,
         "tags": [
           "nature"
-        ]
+        ],
+        "multi_objective": {
+          "C": 0.56,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.565
+        },
+        "metrics": {
+          "C": 0.56,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.565
+        }
       }
     },
     "selected_destinations": [
@@ -220,11 +316,59 @@
       {
         "name": "Patung Sigale Gale",
         "timestamp": "2026-04-28 09:09:50.530822"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 20:12:01.649345"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 20:25:59.443492"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 20:26:00.758014"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 20:26:01.759924"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 20:26:04.605175"
+      },
+      {
+        "name": "Bolon Simanindo",
+        "timestamp": "2026-05-10 21:57:04.870712"
+      },
+      {
+        "name": "Museum Huta Bolon Simanindo",
+        "timestamp": "2026-05-10 23:08:45.618832"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 23:18:11.960369"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 23:18:12.807350"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 23:32:00.371111"
+      },
+      {
+        "name": "Kebun Teh Bah Butong",
+        "timestamp": "2026-05-13 12:09:22.998370"
+      },
+      {
+        "name": "Aek Natonang",
+        "timestamp": "2026-05-13 12:19:43.814107"
       }
     ]
   },
   "user_zydpg97c": {
-      "history": [
+    "history": [
       "hi ",
       "wisata danau toba ",
       "Pilih Patung Sigale Gale",
@@ -261,47 +405,90 @@
       "Pilih Patung Sigale Gale",
       "Pilih Batak King Grave",
       "Pilih Batak King Grave",
-      "Cari rumah makan sekitar"
+      "Cari rumah makan sekitar",
+      "hi",
+      "halo",
+      "rekomendasi wissata toba",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "rekomendasi wisata di danau toba ",
+      "Pilih Museum Huta Bolon Simanindo",
+      "Pilih Museum Huta Bolon Simanindo",
+      "saya mau ke pulau samosir ",
+      "Cari rumah makan sekitar",
+      "hi",
+      "rekomendasi wisata sekitar toba",
+      "Pilih Taman Getsemani",
+      "Pilih Taman Getsemani",
+      "Cari rumah makan sekitar",
+      "rekomendasi wiasata toba",
+      "Pilih Toga sinaga",
+      "Pilih Toga sinaga",
+      "Pilih Toga sinaga",
+      "Pilih Toga sinaga",
+      "rekomendasi wisata sekitar toba",
+      "Pilih Huta Ginjang",
+      "Pilih Huta Ginjang",
+      "Buat itinerary 3 hari 2 malam, budget 2 juta wisata toba",
+      "Buat itinerary 3 hari 2 malam, budget 2 juta",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Saya mau liburan ke huta ginjang 3 hari 2 malam dengan budget 3 juta ",
+      "Saya mau liburan ke danau toba 3 hari 2 malam dengan budget 3 juta",
+      "buatlah  itenary 3 hari 2 malam di danau toba budget 2 jt"
     ],
     "preferences": {
       "selected_destination": {
-        "rank": 3,
-        "name": "Batak King Grave",
+        "rank": 1,
+        "name": "Huta Ginjang",
         "type": "cultural",
-        "rating": 4.1,
-        "lat": 2.651358,
-        "lng": 98.860585,
-        "score": 0.739,
-        "reason": "Rating tinggi (4.1); Cuaca Clear cocok untuk cultural; Tidak terlalu ramai",
-        "weather_note": "Clear, 26.9\u00b0C \u2014 cuaca ideal",
+        "rating": 3.6,
+        "lat": 2.314576,
+        "lng": 98.970496,
+        "score": 0.72,
+        "reason": "Rating tinggi (3.6); Cuaca Sunny cocok untuk cultural; Tidak terlalu ramai",
+        "weather_note": "Sunny, 21.8\u00b0C \u2014 cuaca ideal",
         "crowd_note": "Sepi (trend: naik) \u2014 sekarang",
         "weather": {
-          "location": "Batak King Grave",
-          "area": "Simalungun",
-          "temperature": 26.9,
-          "condition": "Clear",
-          "time_of_day": "afternoon",
-          "humidity": 83,
-          "wind_speed": 12,
+          "location": "Huta Ginjang",
+          "area": "Humbang Hasundutan",
+          "temperature": 21.8,
+          "condition": "Sunny",
+          "time_of_day": "morning",
+          "humidity": 87,
+          "wind_speed": 16,
           "source": "fallback"
         },
         "crowd": {
-          "location": "Batak King Grave",
-          "score": 0.33,
+          "location": "Huta Ginjang",
+          "score": 0.19,
           "level": "sepi",
           "trend": "naik",
           "best_time": "sekarang",
           "confidence": "medium",
           "data_source_note": "Estimasi berdasarkan waktu & baseline",
-          "heuristic_score": 0.33,
+          "heuristic_score": 0.19,
           "mobile_score": null,
           "sample_size": null
         },
-        "area": "Simalungun",
+        "area": "Humbang Hasundutan",
         "accessibility": 0.5,
         "tags": [
           "cultural"
-        ]
+        ],
+        "multi_objective": {
+          "C": 0.81,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.627
+        },
+        "metrics": {
+          "C": 0.81,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.627
+        }
       }
     },
     "selected_destinations": [
@@ -352,7 +539,1241 @@
       {
         "name": "Batak King Grave",
         "timestamp": "2026-04-28 11:43:11.803793"
+      },
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-10 20:31:19.006417"
+      },
+      {
+        "name": "Museum Huta Bolon Simanindo",
+        "timestamp": "2026-05-10 21:31:14.136342"
+      },
+      {
+        "name": "Taman Getsemani",
+        "timestamp": "2026-05-11 06:38:18.278690"
+      },
+      {
+        "name": "Toga sinaga",
+        "timestamp": "2026-05-11 07:02:05.253852"
+      },
+      {
+        "name": "Toga sinaga",
+        "timestamp": "2026-05-11 07:02:06.092213"
+      },
+      {
+        "name": "Huta Ginjang",
+        "timestamp": "2026-05-11 08:14:07.715951"
       }
     ]
+  },
+  "user_ulmfea42": {
+    "history": [
+      "hi",
+      "rekomendasi wisata toba ",
+      "HI",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "buat itenary 3 hari 2 malam dengan budget 3 juta di wisata toba",
+      "buat itenary 3 hari 2 malam dengan budget 2 juta di danau toba",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "saya mau jalan ke danau toba 3 hari 2 malam dengan budget 2 juta ",
+      "Buat itinerary 3 hari 2 malam, budget 2 juta",
+      "saya mau liburan 3 hari 2 malam dengan budget 2 jt",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "saya mau berlibur 3 hari 2 malam dengan budget 2 jt",
+      "Pilih Goa Maria",
+      "Pilih Goa Maria",
+      "saya mau berlibur 3 hari 2 malam dengan budget 2jt",
+      "saya mau berlibur 3 hari 2 malam budget 2 jt",
+      "saya mau jalan 3 hari 2 malam dengan budget 2 jt ",
+      "saya mau jalan 3 hari 2 malam budget 2 jt ",
+      "saya mau jalan 3 hari 2 malam budget 2jt",
+      "saya mau liburan 3 hari 2 malam dengan budget 2 jt"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 5,
+        "name": "Goa Maria",
+        "type": "nature",
+        "rating": 3.7,
+        "lat": 2.492182,
+        "lng": 98.808504,
+        "score": 0.813,
+        "reason": "Rating tinggi (3.7); Cuaca Sunny cocok untuk nature; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 29.1\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Goa Maria",
+          "area": "Toba Samosir",
+          "temperature": 29.1,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 87,
+          "wind_speed": 19,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Goa Maria",
+          "score": 0.48,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.48,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Toba Samosir",
+        "accessibility": 0.5,
+        "tags": [
+          "nature"
+        ],
+        "multi_objective": {
+          "C": 0.52,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.555
+        },
+        "metrics": {
+          "C": 0.52,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.555
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Goa Maria",
+        "timestamp": "2026-05-14 12:21:34.793270"
+      }
+    ]
+  },
+  "check_user": {
+    "history": [
+      "Pilih Taman Getsemani",
+      "Pilih Taman Getsemani"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "name": "Taman Getsemani",
+        "baseline_crowd": 0.45,
+        "type": "nature",
+        "lat": 2.6609915,
+        "lng": 98.9303531,
+        "area": "Simalungun"
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Taman Getsemani",
+        "timestamp": "2026-05-11 07:15:10.122907"
+      }
+    ]
+  },
+  "test_user_123": {
+    "history": [
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "Pilih Samosir"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "name": "Samosir",
+        "lat": 2.6807664,
+        "lng": 98.8370103,
+        "type": "island",
+        "source": "static"
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:23:48.720308"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:35:04.349686"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:37:16.833689"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:38:47.842344"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:39:26.150831"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:40:26.057857"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 11:58:29.201961"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 11:59:33.658108"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 16:33:20.901668"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 16:33:46.493078"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 16:34:20.594072"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 16:34:55.996996"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 16:45:56.707030"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 16:46:30.349394"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 16:47:09.691320"
+      }
+    ]
+  },
+  "user_8ru7zfbr": {
+    "history": [
+      "hi",
+      "rekomendasi wisata ",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale",
+      "rekomendasi wisata sekitar toba",
+      "Pilih Patung Yesus, Bukit Sibea-bea",
+      "Pilih Patung Yesus, Bukit Sibea-bea",
+      "rekomendasi wisata sekitar toba",
+      "Pilih Huta Ginjang",
+      "Pilih Huta Ginjang",
+      "rekomendasi wisata sekitar toba",
+      "rekomendasi wisata ",
+      "Pilih Batu Hobon",
+      "Pilih Batu Hobon",
+      "rekomendasi wisata toba",
+      "Pilih Batu Hobon",
+      "Pilih Batu Hobon",
+      "rekomendasi wisata sekitar toba",
+      "Pilih Patung Yesus, Bukit Sibea-bea",
+      "Pilih Patung Yesus, Bukit Sibea-bea",
+      "berapa biaya untuk 3 hari disana "
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 5,
+        "name": "Patung Yesus, Bukit Sibea-bea",
+        "type": "religious",
+        "rating": 4,
+        "lat": 2.550458,
+        "lng": 98.671947,
+        "score": 0.74,
+        "reason": "Rating tinggi (4.0); Cuaca Sunny cocok untuk religious; Tidak terlalu ramai",
+        "weather_note": "Sunny, 25.1\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sepi (trend: naik) \u2014 sekarang",
+        "weather": {
+          "location": "Patung Yesus, Bukit Sibea-bea",
+          "area": "Toba Samosir",
+          "temperature": 25.1,
+          "condition": "Sunny",
+          "time_of_day": "morning",
+          "humidity": 74,
+          "wind_speed": 5,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Patung Yesus, Bukit Sibea-bea",
+          "score": 0.33,
+          "level": "sepi",
+          "trend": "naik",
+          "best_time": "sekarang",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.33,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Toba Samosir",
+        "accessibility": 0.5,
+        "tags": [
+          "religious"
+        ],
+        "multi_objective": {
+          "C": 0.67,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.593
+        },
+        "metrics": {
+          "C": 0.67,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.593
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-11 08:27:37.318665"
+      },
+      {
+        "name": "Patung Yesus, Bukit Sibea-bea",
+        "timestamp": "2026-05-11 08:43:49.212083"
+      },
+      {
+        "name": "Huta Ginjang",
+        "timestamp": "2026-05-11 08:52:47.199446"
+      },
+      {
+        "name": "Batu Hobon",
+        "timestamp": "2026-05-11 09:37:06.655969"
+      },
+      {
+        "name": "Batu Hobon",
+        "timestamp": "2026-05-11 09:55:37.870764"
+      },
+      {
+        "name": "Patung Yesus, Bukit Sibea-bea",
+        "timestamp": "2026-05-11 10:38:23.068625"
+      }
+    ]
+  },
+  "user_jbbu3zjf": {
+    "history": [
+      "Pilih Samosir",
+      "Pilih Samosir",
+      "saya mau liburan 3 hari 2 malam dengan budget 2 jt ",
+      "Pilih Goa Maria",
+      "Pilih Goa Maria",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Cafe Danau View",
+      "Pilih Cafe Danau View",
+      "saya mau jalan 3 hari 2 malam budget 2jt"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 5,
+        "name": "Cafe Danau View",
+        "type": "restaurant",
+        "rating": 4.3,
+        "lat": 2.68,
+        "lng": 98.83,
+        "score": 0.738,
+        "reason": "Cuaca Sunny cocok untuk restaurant; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 26.6\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Cafe Danau View",
+          "area": "Samosir",
+          "temperature": 26.6,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 72,
+          "wind_speed": 18,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Cafe Danau View",
+          "score": 0.53,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.53,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Samosir",
+        "accessibility": null,
+        "tags": [],
+        "multi_objective": {
+          "C": 0.47,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.542
+        },
+        "metrics": {
+          "C": 0.47,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.542
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:27:50.995778"
+      },
+      {
+        "name": "Goa Maria",
+        "timestamp": "2026-05-13 16:22:39.364983"
+      },
+      {
+        "name": "Cafe Danau View",
+        "timestamp": "2026-05-14 14:11:03.461393"
+      }
+    ]
+  },
+  "user_4nx0zijr": {
+    "history": [
+      "Pilih Huta Ginjang",
+      "Pilih Huta Ginjang",
+      "Pilih Huta Ginjang",
+      "Pilih Huta Ginjang",
+      "Pilih Samosir",
+      "Pilih Samosir"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "name": "Samosir",
+        "lat": 2.6807664,
+        "lng": 98.8370103,
+        "type": "island",
+        "source": "static"
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Huta Ginjang",
+        "timestamp": "2026-05-11 08:56:15.767803"
+      },
+      {
+        "name": "Huta Ginjang",
+        "timestamp": "2026-05-11 08:56:23.206308"
+      },
+      {
+        "name": "Samosir",
+        "timestamp": "2026-05-11 08:58:39.134140"
+      }
+    ]
+  },
+  "user_7izw2g30": {
+    "history": [
+      "rekomendasi wisata sekitar toba",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 1,
+        "name": "Patung Sigale Gale",
+        "type": "nature",
+        "rating": 4.1,
+        "lat": 2.651854,
+        "lng": 98.860899,
+        "score": 0.802,
+        "reason": "Rating tinggi (4.1); Cuaca Sunny cocok untuk nature; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 29.2\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: naik) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Patung Sigale Gale",
+          "area": "Simalungun",
+          "temperature": 29.2,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 81,
+          "wind_speed": 18,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Patung Sigale Gale",
+          "score": 0.42,
+          "level": "sedang",
+          "trend": "naik",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.42,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Simalungun",
+        "accessibility": 0.5,
+        "tags": [
+          "nature"
+        ],
+        "multi_objective": {
+          "C": 0.58,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.57
+        },
+        "metrics": {
+          "C": 0.58,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.57
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-13 11:46:32.277800"
+      }
+    ]
+  },
+  "user_fz8tvsfr": {
+    "history": [
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Patung Sigale Gale",
+      "Pilih Patung Sigale Gale"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 1,
+        "name": "Patung Sigale Gale",
+        "type": "nature",
+        "rating": 4.1,
+        "lat": 2.651854,
+        "lng": 98.860899,
+        "score": 0.818,
+        "reason": "Rating tinggi (4.1); Cuaca Sunny cocok untuk nature; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 29.2\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: naik) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Patung Sigale Gale",
+          "area": "Simalungun",
+          "temperature": 29.2,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 81,
+          "wind_speed": 18,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Patung Sigale Gale",
+          "score": 0.42,
+          "level": "sedang",
+          "trend": "naik",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.42,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Simalungun",
+        "accessibility": 0.5,
+        "tags": [
+          "nature"
+        ],
+        "multi_objective": {
+          "C": 0.58,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.57
+        },
+        "metrics": {
+          "C": 0.58,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.57
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Patung Sigale Gale",
+        "timestamp": "2026-05-13 11:58:55.136624"
+      }
+    ]
+  },
+  "user_h3ix19rw": {
+    "history": [
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Rustic lakeside picnic spot",
+      "Pilih Rustic lakeside picnic spot",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Toga sinaga",
+      "Pilih Toga sinaga",
+      "Pilih Toga sinaga",
+      "Pilih Toga sinaga",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Kebun Teh Bah Butong",
+      "Pilih Kebun Teh Bah Butong"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 5,
+        "name": "Kebun Teh Bah Butong",
+        "type": "nature",
+        "rating": 3.9,
+        "lat": 2.85456,
+        "lng": 98.907161,
+        "score": 0.797,
+        "reason": "Rating tinggi (3.9); Cuaca Sunny cocok untuk nature; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 29.7\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Kebun Teh Bah Butong",
+          "area": "Karo",
+          "temperature": 29.7,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 70,
+          "wind_speed": 13,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Kebun Teh Bah Butong",
+          "score": 0.5,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.5,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Karo",
+        "accessibility": 0.5,
+        "tags": [
+          "nature"
+        ],
+        "multi_objective": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        },
+        "metrics": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Rustic lakeside picnic spot",
+        "timestamp": "2026-05-13 12:05:42.967295"
+      },
+      {
+        "name": "Toga sinaga",
+        "timestamp": "2026-05-13 12:06:54.487834"
+      },
+      {
+        "name": "Toga sinaga",
+        "timestamp": "2026-05-13 12:07:02.678407"
+      },
+      {
+        "name": "Kebun Teh Bah Butong",
+        "timestamp": "2026-05-13 12:13:35.243237"
+      }
+    ]
+  },
+  "user_zywpv6ew": {
+    "history": [
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Menara Tele",
+      "Pilih Menara Tele"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 1,
+        "name": "Menara Tele",
+        "type": "viewpoint",
+        "rating": 3.9,
+        "lat": 2.55205,
+        "lng": 98.639939,
+        "score": 0.835,
+        "reason": "Rating tinggi (3.9); Cuaca Sunny cocok untuk viewpoint; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 27.2\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Menara Tele",
+          "area": "Toba Samosir",
+          "temperature": 27.2,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 87,
+          "wind_speed": 5,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Menara Tele",
+          "score": 0.5,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.5,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Toba Samosir",
+        "accessibility": 0.5,
+        "tags": [
+          "viewpoint"
+        ],
+        "multi_objective": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        },
+        "metrics": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Menara Tele",
+        "timestamp": "2026-05-13 12:34:05.296002"
+      }
+    ]
+  },
+  "user_c59mr7fd": {
+    "history": [
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Kebun Teh Bah Butong",
+      "Pilih Kebun Teh Bah Butong",
+      "rekomendasi destinasi",
+      "Pilih Menara Tele",
+      "Pilih Menara Tele"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 1,
+        "name": "Menara Tele",
+        "type": "viewpoint",
+        "rating": 3.9,
+        "lat": 2.55205,
+        "lng": 98.639939,
+        "score": 0.835,
+        "reason": "Rating tinggi (3.9); Cuaca Sunny cocok untuk viewpoint; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 27.2\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Menara Tele",
+          "area": "Toba Samosir",
+          "temperature": 27.2,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 87,
+          "wind_speed": 5,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Menara Tele",
+          "score": 0.5,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.5,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Toba Samosir",
+        "accessibility": 0.5,
+        "tags": [
+          "viewpoint"
+        ],
+        "multi_objective": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        },
+        "metrics": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Kebun Teh Bah Butong",
+        "timestamp": "2026-05-13 12:41:25.303120"
+      },
+      {
+        "name": "Menara Tele",
+        "timestamp": "2026-05-13 12:41:51.043647"
+      }
+    ]
+  },
+  "user_p67zrtwh": {
+    "history": [
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Huta Siallagan",
+      "Pilih Huta Siallagan",
+      "huta sialagan",
+      "rutenya",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Huta Ginjang",
+      "Pilih Huta Ginjang",
+      " cuaca di balige",
+      "Buat itinerary 3 hari 2 malam, budget 2 juta",
+      "Buat itinerary 3 hari 2 malam, budget 2 juta wisata toba",
+      "Buat itinerary 3 hari 2 malam, budget 2 juta"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 3,
+        "name": "Huta Ginjang",
+        "type": "cultural",
+        "rating": 3.6,
+        "lat": 2.314576,
+        "lng": 98.970496,
+        "score": 0.811,
+        "reason": "Rating tinggi (3.6); Cuaca Cloudy cocok untuk cultural; Tingkat keramaian nyaman",
+        "weather_note": "Cloudy, 27.5\u00b0C \u2014 masih nyaman",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Huta Ginjang",
+          "area": "Humbang Hasundutan",
+          "temperature": 27.5,
+          "condition": "Cloudy",
+          "time_of_day": "afternoon",
+          "humidity": 70,
+          "wind_speed": 6,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Huta Ginjang",
+          "score": 0.48,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.48,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Humbang Hasundutan",
+        "accessibility": 0.5,
+        "tags": [
+          "cultural"
+        ],
+        "multi_objective": {
+          "C": 0.52,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.555
+        },
+        "metrics": {
+          "C": 0.52,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.555
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Huta Siallagan",
+        "timestamp": "2026-05-13 12:51:22.877651"
+      },
+      {
+        "name": "Huta Ginjang",
+        "timestamp": "2026-05-13 13:28:51.119381"
+      }
+    ]
+  },
+  "user_blapfimy": {
+    "history": [
+      "rekomendasi destinasi",
+      "Pilih Stone Chairs of Ambarita",
+      "Pilih Stone Chairs of Ambarita",
+      "rekomendasi destinasi",
+      "Pilih Stone Chairs of Ambarita",
+      "Pilih Stone Chairs of Ambarita",
+      "mau pilih destinasi",
+      "Pilih Stone Chairs of Ambarita",
+      "Pilih Stone Chairs of Ambarita"
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 1,
+        "name": "Stone Chairs of Ambarita",
+        "type": "cultural",
+        "rating": 4,
+        "lat": 2.678824,
+        "lng": 98.836541,
+        "score": 0.843,
+        "reason": "Rating tinggi (4.0); Cuaca Sunny cocok untuk cultural; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 31.8\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Stone Chairs of Ambarita",
+          "area": "Simalungun",
+          "temperature": 31.8,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 81,
+          "wind_speed": 10,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Stone Chairs of Ambarita",
+          "score": 0.5,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.5,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Simalungun",
+        "accessibility": 0.5,
+        "tags": [
+          "cultural"
+        ],
+        "multi_objective": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        },
+        "metrics": {
+          "C": 0.5,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.55
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Stone Chairs of Ambarita",
+        "timestamp": "2026-05-13 12:56:00.063730"
+      },
+      {
+        "name": "Stone Chairs of Ambarita",
+        "timestamp": "2026-05-13 13:22:51.720418"
+      },
+      {
+        "name": "Stone Chairs of Ambarita",
+        "timestamp": "2026-05-13 13:24:02.663483"
+      }
+    ]
+  },
+  "user_6h0ggty4": {
+    "history": [
+      "saya mau liburan 2 hari 3 malam dengan budget 2 jt "
+    ],
+    "preferences": {},
+    "selected_destinations": []
+  },
+  "user_azea9log": {
+    "history": [
+      "\ud83d\udccd ITINERARY 3H2M | BASE: TOBA SAMOSIR Budget: Rp 2.000.000 | Preferensi: alamSedikit cerita dulu kenapa itinerary ini saya pilih ya: Saya prioritaskan preferensi kamu ke alam dan kelompokkan semua aktivitas dekat base di Toba Samosir biar kamu nggak bolak-balik. Jadwalnya saya buat santai aja, nggak buru-buru, biar kamu bisa enjoy setiap momen. Oke, yuk lihat detail harinya:\ud83d\udccd Hari 1: Tiba & Santai di Toba Samosir09:00 \ud83d\ude8c Hadabuan Naisogop Kepadatan sekitar 46% (sedang), cuaca Light Rain 29.9\u00b0C. \u00b123.4 km dari base Tiba dan langsung eksplorasi ringan. 12:00 \ud83c\udfde\ufe0f Pusat Informasi Toba Caldera UNESCO Global Geopark (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Cloudy 25.8\u00b0C. \u00b122.5 km dari base15:00 \ud83d\udea2 Kubah Lava Dasirik (estimasi Rp 10.000) Kepadatan sekitar 39% (sedang), cuaca Clear 30.8\u00b0C. \u00b122.7 km dari base18:00 \ud83c\udfde\ufe0f Sopo Guru Tatea Bulan (estimasi Rp 10.000) Kepadatan sekitar 35% (sedang), cuaca Light Rain 26.1\u00b0C. \u00b122.7 km dari base\ud83d\udccd Hari 2: Eksplorasi Santai Sekitar TOBA SAMOSIR07:00 \ud83c\udfde\ufe0f Goa Maria (estimasi Rp 10.000) Kepadatan sekitar 45% (sedang), cuaca Sunny 28.4\u00b0C.10:00 \ud83c\udfde\ufe0f Toga sinaga (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 29.8\u00b0C. \u00b12.8 km dari base13:00 \ud83c\udfde\ufe0f Samto Aek Rangat (estimasi Rp 10.000) Kepadatan sekitar 48% (sedang), cuaca Sunny 26.1\u00b0C. \u00b19.3 km dari base16:00 \ud83c\udfde\ufe0f Hot springs (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Cloudy 30.1\u00b0C. \u00b18.1 km dari base\ud83d\udccd Hari 3: Spot Terakhir & Pulang08:00 \ud83c\udfde\ufe0f Tugu Hariandja monument (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 28.7\u00b0C. \u00b119.0 km dari base11:00 \ud83c\udfde\ufe0f Rice Terraces (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Sunny 30.0\u00b0C. \u00b117.2 km dari base\ud83d\udcb0 ESTIMASI BIAYA (Per Orang)Akomodasi 2 malam: Rp 700.000Tiket destinasi & aktivitas: Rp 30.000Transportasi (multimodal): Rp 150.000Makan & konsumsi harian: Rp 360.000Oleh-oleh (opsional): Rp 150.000\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500TOTAL: Rp 1.390.000Sisa budget kamu: Rp 610.000\ud83d\udcca Dampak Perjalanan Kamu:Crowd Distribution Index: 0.80UMKM Exposure Score: 0.30Environmental Load Reduction: 0.61Overall Score: 0.45/1.0\ud83d\udca1 Tips dari Saya:\u2705 Kunjungi destinasi pagi hari (07:00-09:00) biar nggak ketemu crowd puncak\u2705 Semua aktivitas dalam radius 5-15km dari base, jadi waktu transit minimal\u2705 Makan selalu saya pilih yang <2km dari lokasi aktivitas, biar hemat waktu & dukung UMKM sekitarMau saya kirim detail peta interaktifnya?",
+      "\ud83d\udccd ITINERARY 3H2M | BASE: TOBA SAMOSIR Budget: Rp 2.000.000 | Preferensi: alamSedikit cerita dulu kenapa itinerary ini saya pilih ya: Saya prioritaskan preferensi kamu ke alam dan kelompokkan semua aktivitas dekat base di Toba Samosir biar kamu nggak bolak-balik. Jadwalnya saya buat santai aja, nggak buru-buru, biar kamu bisa enjoy setiap momen. Oke, yuk lihat detail harinya:\ud83d\udccd Hari 1: Tiba & Santai di Toba Samosir09:00 \ud83d\ude8c Hadabuan Naisogop Kepadatan sekitar 46% (sedang), cuaca Light Rain 29.9\u00b0C. \u00b123.4 km dari base Tiba dan langsung eksplorasi ringan. 12:00 \ud83c\udfde\ufe0f Pusat Informasi Toba Caldera UNESCO Global Geopark (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Cloudy 25.8\u00b0C. \u00b122.5 km dari base15:00 \ud83d\udea2 Kubah Lava Dasirik (estimasi Rp 10.000) Kepadatan sekitar 39% (sedang), cuaca Clear 30.8\u00b0C. \u00b122.7 km dari base18:00 \ud83c\udfde\ufe0f Sopo Guru Tatea Bulan (estimasi Rp 10.000) Kepadatan sekitar 35% (sedang), cuaca Light Rain 26.1\u00b0C. \u00b122.7 km dari base",
+      "\ud83d\udccd ITINERARY 3H2M | BASE: TOBA SAMOSIR Budget: Rp 2.000.000 | Preferensi: alamSedikit cerita dulu kenapa itinerary ini saya pilih ya: Saya prioritaskan preferensi kamu ke alam dan kelompokkan semua aktivitas dekat base di Toba Samosir biar kamu nggak bolak-balik. Jadwalnya saya buat santai aja, nggak buru-buru, biar kamu bisa enjoy setiap momen. Oke, yuk lihat detail harinya:\ud83d\udccd Hari 1: Tiba & Santai di Toba Samosir09:00 \ud83d\ude8c Hadabuan Naisogop Kepadatan sekitar 46% (sedang), cuaca Light Rain 29.9\u00b0C. \u00b123.4 km dari base Tiba dan langsung eksplorasi ringan.12:00 \ud83c\udfde\ufe0f Pusat Informasi Toba Caldera UNESCO Global Geopark (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Cloudy 25.8\u00b0C. \u00b122.5 km dari base15:00 \ud83d\udea2 Kubah Lava Dasirik (estimasi Rp 10.000) Kepadatan sekitar 39% (sedang), cuaca Clear 30.8\u00b0C. \u00b122.7 km dari base18:00 \ud83c\udfde\ufe0f Sopo Guru Tatea Bulan (estimasi Rp 10.000) Kepadatan sekitar 35% (sedang), cuaca Light Rain 26.1\u00b0C. \u00b122.7 km dari base\ud83d\udccd Hari 2: Eksplorasi Santai Sekitar TOBA SAMOSIR07:00 \ud83c\udfde\ufe0f Goa Maria (estimasi Rp 10.000) Kepadatan sekitar 45% (sedang), cuaca Sunny 28.4\u00b0C.10:00 \ud83c\udfde\ufe0f Toga sinaga (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 29.8\u00b0C. \u00b12.8 km dari base13:00 \ud83c\udfde\ufe0f Samto Aek Rangat (estimasi Rp 10.000) Kepadatan sekitar 48% (sedang), cuaca Sunny 26.1\u00b0C. \u00b19.3 km dari base16:00 \ud83c\udfde\ufe0f Hot springs (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Cloudy 30.1\u00b0C. \u00b18.1 km dari base\ud83d\udccd Hari 3: Spot Terakhir & Pulang08:00 \ud83c\udfde\ufe0f Tugu Hariandja monument (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 28.7\u00b0C. \u00b119.0 km dari base11:00 \ud83c\udfde\ufe0f Rice Terraces (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Sunny 30.0\u00b0C. \u00b117.2 km dari base\ud83d\udcb0 ESTIMASI BIAYA (Per Orang)Akomodasi 2 malam: Rp 700.000Tiket destinasi & aktivitas: Rp 30.000Transportasi (multimodal): Rp 150.000Makan & konsumsi harian: Rp 360.000Oleh-oleh (opsional): Rp 150.000\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500TOTAL: Rp 1.390.000Sisa budget kamu: Rp 610.000\ud83d\udcca Dampak Perjalanan Kamu:Crowd Distribution Index: 0.80 \u2192 Kamu bantu sebarkan wisatawan ke beberapa area, nggak numpuk di 1 tempatUMKM Exposure Score: 0.30 \u2192 0 UMKM lokal dapat exposure dari kunjungan kamuEnvironmental Load Reduction: 0.61 \u2192 Tekanan lingkungan lebih rendah karena rute clustered, nggak bolak-balikOverall Score: 0.45/1.0 \u2192 Itinerary ini cukup optimal menurut sistem \ud83d\ude0a\ud83d\udca1 Tips dari Saya:\u2705 Kunjungi destinasi pagi hari (07:00-09:00) biar nggak ketemu crowd puncak\u2705 Semua aktivitas dalam radius 5-15km dari base, jadi waktu transit minimal\u2705 Makan selalu saya pilih yang <2km dari lokasi aktivitas, biar hemat waktu & dukung UMKM sekitarMau saya kirim detail peta interaktifnya? Atau mau ubah preferensi dulu? Saya siap bantu! \ud83d\ude80",
+      "\ud83d\udccd ITINERARY 3H2M | BASE: TOBA SAMOSIR Budget: Rp 2.000.000 | Preferensi: alamSedikit cerita dulu kenapa itinerary ini saya pilih ya: Saya prioritaskan preferensi kamu ke alam dan kelompokkan semua aktivitas dekat base di Toba Samosir biar kamu nggak bolak-balik. Jadwalnya saya buat santai aja, nggak buru-buru, biar kamu bisa enjoy setiap momen. Oke, yuk lihat detail harinya:\ud83d\udccd Hari 1: Tiba & Santai di Toba Samosir09:00 \ud83d\ude8c Hadabuan Naisogop Kepadatan sekitar 46% (sedang), cuaca Light Rain 29.9\u00b0C. \u00b123.4 km dari base Tiba dan langsung eksplorasi ringan.12:00 \ud83c\udfde\ufe0f Pusat Informasi Toba Caldera UNESCO Global Geopark (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Cloudy 25.8\u00b0C. \u00b122.5 km dari base15:00 \ud83d\udea2 Kubah Lava Dasirik (estimasi Rp 10.000) Kepadatan sekitar 39% (sedang), cuaca Clear 30.8\u00b0C. \u00b122.7 km dari base18:00 \ud83c\udfde\ufe0f Sopo Guru Tatea Bulan (estimasi Rp 10.000) Kepadatan sekitar 35% (sedang), cuaca Light Rain 26.1\u00b0C. \u00b122.7 km dari base\ud83d\udccd Hari 2: Eksplorasi Santai Sekitar TOBA SAMOSIR07:00 \ud83c\udfde\ufe0f Goa Maria (estimasi Rp 10.000) Kepadatan sekitar 45% (sedang), cuaca Sunny 28.4\u00b0C.10:00 \ud83c\udfde\ufe0f Toga sinaga (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 29.8\u00b0C. \u00b12.8 km dari base13:00 \ud83c\udfde\ufe0f Samto Aek Rangat (estimasi Rp 10.000) Kepadatan sekitar 48% (sedang), cuaca Sunny 26.1\u00b0C. \u00b19.3 km dari base16:00 \ud83c\udfde\ufe0f Hot springs (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Cloudy 30.1\u00b0C. \u00b18.1 km dari base\ud83d\udccd Hari 3: Spot Terakhir & Pulang08:00 \ud83c\udfde\ufe0f Tugu Hariandja monument (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 28.7\u00b0C. \u00b119.0 km dari base11:00 \ud83c\udfde\ufe0f Rice Terraces (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Sunny 30.0\u00b0C. \u00b117.2 km dari base\ud83d\udcb0 ESTIMASI BIAYA (Per Orang)Akomodasi 2 malam: Rp 700.000Tiket destinasi & aktivitas: Rp 30.000Transportasi (multimodal): Rp 150.000Makan & konsumsi harian: Rp 360.000Oleh-oleh (opsional): Rp 150.000\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500TOTAL: Rp 1.390.000Sisa budget kamu: Rp 610.000\ud83d\udcca Dampak Perjalanan Kamu:Crowd Distribution Index: 0.80 \u2192 Kamu bantu sebarkan wisatawan ke beberapa area, nggak numpuk di 1 tempatUMKM Exposure Score: 0.30 \u2192 0 UMKM lokal dapat exposure dari kunjungan kamuEnvironmental Load Reduction: 0.61 \u2192 Tekanan lingkungan lebih rendah karena rute clustered, nggak bolak-balikOverall Score: 0.45/1.0 \u2192 Itinerary ini cukup optimal menurut sistem \ud83d\ude0a\ud83d\udca1 Tips dari Saya:\u2705 Kunjungi destinasi pagi hari (07:00-09:00) biar nggak ketemu crowd puncak\u2705 Semua aktivitas dalam radius 5-15km dari base, jadi waktu transit minimal\u2705 Makan selalu saya pilih yang <2km dari lokasi aktivitas, biar hemat waktu & dukung UMKM sekitarMau saya kirim detail peta interaktifnya?",
+      "\ud83d\udccd ITINERARY 3H2M | BASE: TOBA SAMOSIR Budget: Rp 2.000.000 | Preferensi: alamSedikit cerita dulu kenapa itinerary ini saya pilih ya: Saya prioritaskan preferensi kamu ke alam dan kelompokkan semua aktivitas dekat base di Toba Samosir biar kamu nggak bolak-balik. Jadwalnya saya buat santai aja, nggak buru-buru, biar kamu bisa enjoy setiap momen. Oke, yuk lihat detail harinya:\ud83d\udccd Hari 1: Tiba & Santai di Toba Samosir09:00 \ud83d\ude8c Hadabuan Naisogop Kepadatan sekitar 46% (sedang), cuaca Light Rain 29.9\u00b0C. \u00b123.4 km dari base Tiba dan langsung eksplorasi ringan.12:00 \ud83c\udfde\ufe0f Pusat Informasi Toba Caldera UNESCO Global Geopark (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Cloudy 25.8\u00b0C. \u00b122.5 km dari base15:00 \ud83d\udea2 Kubah Lava Dasirik (estimasi Rp 10.000) Kepadatan sekitar 39% (sedang), cuaca Clear 30.8\u00b0C. \u00b122.7 km dari base18:00 \ud83c\udfde\ufe0f Sopo Guru Tatea Bulan (estimasi Rp 10.000) Kepadatan sekitar 35% (sedang), cuaca Light Rain 26.1\u00b0C. \u00b122.7 km dari base\ud83d\udccd Hari 2: Eksplorasi Santai Sekitar TOBA SAMOSIR07:00 \ud83c\udfde\ufe0f Goa Maria (estimasi Rp 10.000) Kepadatan sekitar 45% (sedang), cuaca Sunny 28.4\u00b0C.10:00 \ud83c\udfde\ufe0f Toga sinaga (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 29.8\u00b0C. \u00b12.8 km dari base13:00 \ud83c\udfde\ufe0f Samto Aek Rangat (estimasi Rp 10.000) Kepadatan sekitar 48% (sedang), cuaca Sunny 26.1\u00b0C. \u00b19.3 km dari base16:00 \ud83c\udfde\ufe0f Hot springs (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Cloudy 30.1\u00b0C. \u00b18.1 km dari base\ud83d\udccd Hari 3: Spot Terakhir & Pulang08:00 \ud83c\udfde\ufe0f Tugu Hariandja monument (estimasi Rp 10.000) Kepadatan sekitar 43% (sedang), cuaca Sunny 28.7\u00b0C. \u00b119.0 km dari base11:00 \ud83c\udfde\ufe0f Rice Terraces (estimasi Rp 10.000) Kepadatan sekitar 34% (sepi), cuaca Sunny 30.0\u00b0C. \u00b117.2 km dari base\ud83d\udcb0 ESTIMASI BIAYA (Per Orang)Akomodasi 2 malam: Rp 700.000Tiket destinasi & aktivitas: Rp 30.000Transportasi (multimodal): Rp 150.000Makan & konsumsi harian: Rp 360.000Oleh-oleh (opsional): Rp 150.000\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500TOTAL: Rp 1.390.000Sisa budget kamu: Rp 610.000\ud83d\udcca Dampak Perjalanan Kamu:Crowd Distribution Index: 0.80 \u2192 Kamu bantu sebarkan wisatawan ke beberapa area, nggak numpuk di 1 tempatUMKM Exposure Score: 0.30 \u2192 0 UMKM lokal dapat exposure dari kunjungan kamuEnvironmental Load Reduction: 0.61 \u2192 Tekanan lingkungan lebih rendah karena rute clustered, nggak bolak-balikOverall Score: 0.45/1.0 \u2192 Itinerary ini cukup optimal menurut sistem \ud83d\ude0a\ud83d\udca1 Tips dari Saya:\u2705 Kunjungi destinasi pagi hari (07:00-09:00) biar nggak ketemu crowd puncak\u2705 Semua aktivitas dalam radius 5-15km dari base, jadi waktu transit minimal\u2705 Makan selalu saya pilih yang <2km dari lokasi aktivitas, biar hemat waktu & dukung UMKM sekitarMau saya kirim detail peta interaktifnya?"
+    ],
+    "preferences": {},
+    "selected_destinations": []
+  },
+  "user_hfanmlbw": {
+    "history": [
+      "saya mau jalan 3 hari 2 malam dengna budget 2 jt",
+      "saya mau  liburan 3 hari 2 malam dengan budget 2 jt"
+    ],
+    "preferences": {},
+    "selected_destinations": []
+  },
+  "user_73r7br2j": {
+    "history": [
+      "Buat itinerary 2 hari 1 malam di Samosir"
+    ],
+    "preferences": {},
+    "selected_destinations": []
+  },
+  "user_i1hb7f6w": {
+    "history": [
+      "saya mau berlibur 3 hari 2 malam dengan budget 3jt",
+      "saya mau rekomendasi lokasi wisata toba",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "buatlah rutenya ",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "buat rutenya",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "hi",
+      "rekomendasi wisata",
+      "Pilih Pusuk Buhit",
+      "Pilih Pusuk Buhit",
+      "rutenya",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "buat rutenya ",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Karo Museum",
+      "Pilih Karo Museum",
+      "Pilih Pusuk Buhit",
+      "Pilih Pusuk Buhit",
+      "rutenya ",
+      "saya mau liburan 3 hari 2 malam di sekitar danau toba budget 2jt",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Pusuk Buhit",
+      "Pilih Pusuk Buhit",
+      "Buat itinerary 2 hari 1 malam di Samosir",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Pusuk Buhit",
+      "Pilih Pusuk Buhit",
+      "buatlah rutenya ",
+      "saya mau berlibur di sekitar danau toba kira kira 3 hari 2 malam dengan budget 2 jt ",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Pusuk Buhit",
+      "Pilih Pusuk Buhit",
+      "buatlah rutenya kesana",
+      "saya mau jalan jalan sekitar danau toba  3 hari 2 malam budger 2 jt",
+      "Aku pengen yang view bagus tapi tidak terlalu ramai. Rekomendasikan destinasi hari ini di sekitar Danau Toba",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Pilih Pusuk Buhit",
+      "Pilih Pusuk Buhit",
+      "coba buatkan rutenya dan berapa lama kesana",
+      "sepertinya saya masih bingung , saya mau liburan sekitar danau toba 3 hari 2 malam dengan budget 2 jt",
+      "Pilih Air Terjun Sipisopiso",
+      "Pilih Air Terjun Sipisopiso",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "Saya ingin liburan santai di Danau Toba selama 2 hari bersama keluarga",
+      "Saya ingin pergi ke Parapat hari ini",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "saya ingin ke parapat hari ini ",
+      "saya mau ke Patung Sigale Gale  hari ini ",
+      "saya mau keparapt hari ini ",
+      "Saya ingin mencari tempat makan lokal yang tidak terlalu ramaiSaya ingin mencari tempat makan lokal yang tidak terlalu ramai",
+      "Rekomendasikan wisata outdoor hari ini.",
+      "Rekomendasikan destinasi populer sekitar saya",
+      "saya mau ke parapat hari iin ",
+      "saya mau ke parapat hari ini ",
+      "saya mau keparapat hari ini ",
+      "saya mau ke parapat hari ini ",
+      "saya mau keparapat hari in "
+    ],
+    "preferences": {
+      "selected_destination": {
+        "rank": 1,
+        "name": "Air Terjun Sipisopiso",
+        "type": "nature",
+        "rating": 4.7,
+        "lat": 2.58,
+        "lng": 98.785,
+        "score": 0.738,
+        "reason": "Rating tinggi (4.7); Cuaca Sunny cocok untuk nature; Tingkat keramaian nyaman",
+        "weather_note": "Sunny, 28.5\u00b0C \u2014 cuaca ideal",
+        "crowd_note": "Sedang (trend: stabil) \u2014 sekarang atau sore hari",
+        "weather": {
+          "location": "Air Terjun Sipisopiso",
+          "area": "Tobasa",
+          "temperature": 28.5,
+          "condition": "Sunny",
+          "time_of_day": "afternoon",
+          "humidity": 77,
+          "wind_speed": 14,
+          "source": "fallback"
+        },
+        "crowd": {
+          "location": "Air Terjun Sipisopiso",
+          "score": 0.59,
+          "level": "sedang",
+          "trend": "stabil",
+          "best_time": "sekarang atau sore hari",
+          "confidence": "medium",
+          "data_source_note": "Estimasi berdasarkan waktu & baseline",
+          "heuristic_score": 0.59,
+          "mobile_score": null,
+          "sample_size": null
+        },
+        "area": "Tobasa",
+        "accessibility": null,
+        "tags": [],
+        "multi_objective": {
+          "C": 0.41,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.527
+        },
+        "metrics": {
+          "C": 0.41,
+          "U": 0.5,
+          "E": 0.7,
+          "T": 0.5,
+          "composite": 0.527
+        }
+      }
+    },
+    "selected_destinations": [
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 19:14:58.792277"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 19:15:12.222637"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 19:21:52.132464"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 19:27:18.007876"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 19:29:51.606600"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 20:29:49.166471"
+      },
+      {
+        "name": "Pusuk Buhit",
+        "timestamp": "2026-05-14 21:32:49.973687"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-14 21:59:35.406293"
+      },
+      {
+        "name": "Karo Museum",
+        "timestamp": "2026-05-15 13:55:21.457498"
+      },
+      {
+        "name": "Pusuk Buhit",
+        "timestamp": "2026-05-15 13:56:13.423800"
+      },
+      {
+        "name": "Pusuk Buhit",
+        "timestamp": "2026-05-15 14:21:49.660309"
+      },
+      {
+        "name": "Pusuk Buhit",
+        "timestamp": "2026-05-15 14:28:16.786701"
+      },
+      {
+        "name": "Pusuk Buhit",
+        "timestamp": "2026-05-15 14:35:28.170595"
+      },
+      {
+        "name": "Pusuk Buhit",
+        "timestamp": "2026-05-15 14:45:24.060973"
+      },
+      {
+        "name": "Air Terjun Sipisopiso",
+        "timestamp": "2026-05-15 14:48:14.438905"
+      }
+    ]
+  },
+  "test_user": {
+    "history": [
+      "Rekomendasikan destinasi populer sekitar saya"
+    ],
+    "preferences": {},
+    "selected_destinations": []
+  },
+  "user_0m1fon19": {
+    "history": [
+      "Saya ingin pergi ke Parapat hari ini.",
+      "Saya ingin pergi ke Parapat hari ini."
+    ],
+    "preferences": {},
+    "selected_destinations": []
+  },
+  "ui_test": {
+    "history": [
+      "Saya ingin pergi ke Parapat hari ini."
+    ],
+    "preferences": {},
+    "selected_destinations": []
   }
 }

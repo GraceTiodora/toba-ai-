@@ -1,13 +1,18 @@
 import "./App.css";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import MapView from "./components/MapView";
+import RouteMap from "./components/RouteMap";
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
 import VisitedPage from "./pages/VisitedPage";
 import AboutPage from "./pages/AboutPage";
 import DestinationList from "./components/DestinationList";
 import { sendMessage as apiSendMessage, saveUserLocation, getRoute } from "./services/api";
+import AgenticTrace from "./components/AgenticTrace";
+import SelectDestinationCard from "./components/SelectDestinationCard";
+import ItineraryCard from "./components/ItineraryCard";
+import OvertourismCard from "./components/OvertourismCard";
 
 function ChatPage({
   messages,
@@ -20,36 +25,53 @@ function ChatPage({
   activeLocation,
   onSelectDestination,
   selectedDestination,
+  chatSectionRef,
+  messagesEndRef,
 }) {
-  return (
-    <>
-      <section className="hero-compact">
-        <img src="/images/toba.jpg" alt="Danau Toba" />
-        <div className="hero-compact-content">
-          <span className="hello-tag">Halo! 👋</span>
-          <h1>
-            Saya <span>AI Toba</span>,
-            <br />
-            asisten virtual pariwisata
-            <br />
-            Danau Toba.
-          </h1>
-          <p>
-            Tanyakan apa saja tentang destinasi, aktivitas, kuliner,
-            <br />
-            budaya, atau tips liburan. Saya siap membantu!
-          </p>
-        </div>
-      </section>
+  const showHero = messages.length === 0;
 
-      <section className="conversation-shell" id="chat">
+  return (
+    <div className="chat-page">
+      <section className="conversation-shell" id="chat" ref={chatSectionRef}>
+        {showHero && (
+          <section className="hero-compact">
+            <img src="/images/toba.jpg" alt="Danau Toba" />
+            <div className="hero-compact-content">
+              <span className="hello-tag">Halo! 👋</span>
+              <h1>
+                Saya <span>AI Toba</span>,
+                <br />
+                asisten virtual pariwisata
+                <br />
+                Danau Toba.
+              </h1>
+              <p>
+                Tanyakan apa saja tentang destinasi, aktivitas, kuliner,
+                <br />
+                budaya, atau tips liburan. Saya siap membantu!
+              </p>
+            </div>
+          </section>
+        )}
+
         <div className="chat-container">
           {messages.map((msg, i) => (
-            <div key={i} className={`chat-row ${msg.role}`}>
-              {msg.text && (
-                <div className="chat-bubble">
-                  {msg.text}
-                </div>
+            <div
+              key={i}
+              className={`chat-row ${msg.role}${msg.route || msg.routeData ? " chat-row-route" : ""}`}
+            >
+              {msg.text && !msg.route && !msg.routeData && (
+                <>
+                  {msg.overtourism ? (
+                    <OvertourismCard data={msg.overtourism} />
+                  ) : ((msg.text || "").toUpperCase().includes("ITINERARY")) || /\bHARI\s*1\b/i.test(msg.text) || msg.text.includes("📍 Hari") ? (
+                    <ItineraryCard text={msg.text} />
+                  ) : (
+                    <div className="chat-bubble" style={{ whiteSpace: "pre-wrap" }}>
+                      {msg.text}
+                    </div>
+                  )}
+                </>
               )}
 
               {msg.destinations && (
@@ -63,11 +85,15 @@ function ChatPage({
 
               {msg.route && (
                 <div className="chat-map">
-                  <MapView
-                    route={msg.route}
-                    startCoords={msg.startCoords}
-                    endCoords={msg.endCoords}
-                  />
+                  {msg.routeData ? (
+                    <RouteMap data={msg.routeData} />
+                  ) : (
+                    <MapView
+                      route={msg.route}
+                      startCoords={msg.startCoords}
+                      endCoords={msg.endCoords}
+                    />
+                  )}
                 </div>
               )}
 
@@ -77,24 +103,18 @@ function ChatPage({
                 </div>
               )}
 
-              {msg.followUpOptions && (
-                <div className="follow-up-options">
-                  <p className="follow-up-text">{msg.followUpText}</p>
-                  <div className="follow-up-buttons">
-                    {msg.followUpOptions.map((opt, idx) => (
-                      <button
-                        key={idx}
-                        className="follow-up-button"
-                        onClick={() => sendMessage(opt.action)}
-                      >
-                        {opt.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
+              {msg.trace && (
+                <AgenticTrace trace={msg.trace} metrics={msg.metrics} />
               )}
+
+              {msg.selectDestinationData && (
+                <SelectDestinationCard data={msg.selectDestinationData} />
+              )}
+
             </div>
           ))}
+
+          <div ref={messagesEndRef} />
 
           {showQuickActions && (
             <>
@@ -127,7 +147,9 @@ function ChatPage({
             </>
           )}
         </div>
+      </section>
 
+      <div className="chat-footer">
         <div className="chat-bar">
           <input
             value={input}
@@ -141,8 +163,8 @@ function ChatPage({
         </div>
 
         <p className="chat-note">AI Toba dapat membuat kesalahan. Informasi penting, harap diverifikasi kembali.</p>
-      </section>
-    </>
+      </div>
+    </div>
   );
 }
 
@@ -156,29 +178,13 @@ function App() {
   const [themeMode, setThemeMode] = useState("siang");
   const [gpsActive, setGpsActive] = useState(false);
   const [gpsLocation, setGpsLocation] = useState(null);
+  const [locationError, setLocationError] = useState("");
+  const chatSectionRef = useRef(null);
+  const messagesEndRef = useRef(null);
   const [visitedDestinations, setVisitedDestinations] = useState(() => {
     const saved = localStorage.getItem("toba-visited");
     return saved ? JSON.parse(saved) : [];
   });
-
-  // Auto-request browser geolocation on mount
-  useEffect(() => {
-    if ("geolocation" in navigator) {
-      navigator.geolocation.getCurrentPosition(
-        (position) => {
-          const loc = {
-            lat: position.coords.latitude,
-            lng: position.coords.longitude,
-          };
-          handleToggleGPS(loc);
-        },
-        (error) => {
-          console.warn("Geolocation denied or failed:", error.message);
-        },
-        { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
-      );
-    }
-  }, []);
 
   useEffect(() => {
     document.body.dataset.theme = themeMode;
@@ -187,11 +193,47 @@ function App() {
     };
   }, [themeMode]);
 
+  useEffect(() => {
+    if (messagesEndRef.current) {
+      messagesEndRef.current.scrollIntoView({ behavior: "smooth", block: "end" });
+    }
+  }, [messages.length]);
+
   const handleToggleGPS = (location) => {
+    setLocationError("");
     setGpsLocation(location);
     setGpsActive(true);
     setActiveLocation({ name: "Lokasi Saya", ...location });
     saveUserLocation(location.lat, location.lng);
+  };
+
+  const requestCurrentLocation = () => {
+    return new Promise((resolve, reject) => {
+      if (!("geolocation" in navigator)) {
+        const error = new Error("Browser tidak mendukung geolokasi.");
+        setLocationError(error.message);
+        reject(error);
+        return;
+      }
+
+      navigator.geolocation.getCurrentPosition(
+        (position) => {
+          const loc = {
+            lat: position.coords.latitude,
+            lng: position.coords.longitude,
+          };
+          handleToggleGPS(loc);
+          resolve(loc);
+        },
+        (error) => {
+          const message = error?.message || "Gagal mendapatkan lokasi. Pastikan izin lokasi diaktifkan.";
+          console.warn("Geolocation denied or failed:", message);
+          setLocationError(message);
+          reject(error);
+        },
+        { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
+      );
+    });
   };
 
   const exampleLocations = {
@@ -355,6 +397,8 @@ function App() {
     const text = customText || input;
     if (!text) return;
 
+    chatSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+
     setMessages((prev) => [...prev, { role: "user", text }]);
 
     const useActiveForRoute = activeLocation && text.toLowerCase().includes("rute") && text.toLowerCase().includes("ke");
@@ -396,33 +440,99 @@ function App() {
 
       const data = await apiSendMessage(text, destinationPayload, mobileData);
 
-      if (data.reply) {
-        const botMsg = { role: "bot", text: data.reply };
+      console.log("📡 RAW API RESPONSE:", {
+        hasReply: !!data.reply,
+        intent: data.intent,
+        hasData: !!data.data,
+        dataKeys: data.data ? Object.keys(data.data) : [],
+        fullResponse: data,
+      });
 
-        // If recommendation intent, render destinations
+      if (data.reply || (data.intent === "recommendation" && data.data?.destinations)) {
+        const botMsg = {
+          role: "bot",
+          text:
+            data.intent === "select_destination"
+              ? `✅ ${data.data?.selected_destination?.name || "Destinasi"} berhasil dipilih.`
+              : data.reply,
+        };
+
+        // If recommendation intent, render destinations only for generic recommendation lists
         if (data.intent === "recommendation" && data.data?.destinations) {
           botMsg.destinations = data.data.destinations;
         }
 
+        if (data.intent === "recommendation" && data.data?.overtourism) {
+          botMsg.text = data.reply;
+          botMsg.overtourism = data.data.overtourism;
+        }
+
         // If select_destination intent, show follow-up options
         if (data.intent === "select_destination") {
-          botMsg.followUpText = "Mau saya bantu dengan apa selanjutnya?";
-          botMsg.followUpOptions = [
-            { label: "🗺️ Buat Rute", action: `Buat rute ke ${data.data?.selected_destination?.name || "destinasi"}` },
-            { label: "🍽️ Cari Rumah Makan", action: "Cari rumah makan sekitar" },
-            { label: "🏨 Cari Penginapan", action: "Cari penginapan sekitar" },
-          ];
+          // Pass all select_destination data for rendering detailed card
+          if (data.data) {
+            botMsg.selectDestinationData = data.data;
+          }
+          botMsg.followUpText = data.data?.followUpText || "Kalau mau lanjut, cukup tulis saja: apakah kamu mau saya buat estimasi biaya untuk berapa orang, berapa hari, dan transportasi apa yang dipakai? Atau mau cari rute, penginapan, dan UMKM di sekitar destinasi ini.";
           setSelectedDestination(data.data?.selected_destination || null);
           addToVisited(data.data?.selected_destination);
         }
 
+        if (data.data?.followUpText) {
+          botMsg.followUpText = data.data.followUpText;
+        }
+
+        if (data.data?.followUpOptions) {
+          botMsg.followUpOptions = data.data.followUpOptions;
+        }
+
         // If route intent from backend
         if (data.intent === "route" && data.data?.route) {
+          console.log("🛣️ Route intent detected");
+          console.log("   Backend data:", {
+            hasRoute: !!data.data.route,
+            hasRouteOptions: !!data.data.routeOptions,
+            hasFastestMode: !!data.data.fastestMode,
+            fastestMode: data.data.fastestMode,
+            allDataKeys: Object.keys(data.data),
+          });
+
+          botMsg.text = "";
+          
           botMsg.route = data.data.route;
           botMsg.startCoords = data.data.start;
           botMsg.endCoords = data.data.end;
-          
+          // Pass complete route data for RouteMap component
+          botMsg.routeData = {
+            route: data.data.route,
+            routeOptions: data.data.routeOptions,
+            fastestMode: data.data.fastestMode,
+            start: data.data.start,
+            end: data.data.end,
+            destination_name: data.data.destination_name,
+          };
+          // Add trace if available
+          if (data.data.trace) {
+            botMsg.trace = data.data.trace;
+          }
+          console.log("   RouteData to pass to RouteMap:", botMsg.routeData);
+          console.log("   msg.route exists?", !!botMsg.route);
+          console.log("   msg.routeData exists?", !!botMsg.routeData);
         }
+
+        // Add trace and metrics if available, except for overtourism result cards
+        if (data.data?.trace && !botMsg.trace && data.intent !== "select_destination" && !data.data?.overtourism) {
+          botMsg.trace = data.data.trace;
+        }
+        if (data.data?.metrics && !botMsg.metrics) {
+          botMsg.metrics = data.data.metrics;
+        }
+
+        console.log("✅ Setting message:", {
+          hasRoute: !!botMsg.route,
+          hasRouteData: !!botMsg.routeData,
+          hasDestinations: !!botMsg.destinations,
+        });
 
         setMessages((prev) => [...prev, botMsg]);
       }
@@ -434,12 +544,12 @@ function App() {
         ]);
       }
 
-      if (data.data?.impact) {
-        setMessages((prev) => [
-          ...prev,
-          { role: "bot", impact: data.data.impact },
-        ]);
-      }
+        if (data.data?.impact) {
+          setMessages((prev) => [
+            ...prev,
+            { role: "bot", impact: data.data.impact },
+          ]);
+        }
 
     } catch {
       setMessages((prev) => [
@@ -471,11 +581,11 @@ function App() {
         onToggleTheme={() => setThemeMode((prev) => (prev === "siang" ? "malam" : "siang"))}
         gpsActive={gpsActive}
         location={gpsLocation}
-        onToggleGPS={handleToggleGPS}
+        onRequestLocation={requestCurrentLocation}
       />
 
       <main className="main-panel">
-        {isChatPage && <Navbar activeLocation={activeLocation} onSetLocation={handleToggleGPS} />}
+        {isChatPage && <Navbar activeLocation={activeLocation} onRequestLocation={requestCurrentLocation} />}
 
         <Routes>
           <Route
@@ -492,6 +602,8 @@ function App() {
                 activeLocation={activeLocation}
                 onSelectDestination={handleSelectDestination}
                 selectedDestination={selectedDestination}
+                chatSectionRef={chatSectionRef}
+                messagesEndRef={messagesEndRef}
               />
             }
           />

@@ -90,7 +90,7 @@ def _fetch_nearby_umkm_osm(lat, lng, radius_km=5):
         response = requests.post(
             OVERPASS_URL,
             data={"data": query},
-            timeout=35,
+            timeout=12,
             headers={"User-Agent": "TobaAI/1.0"}
         )
         response.raise_for_status()

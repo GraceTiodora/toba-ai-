@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Pelabuhan Balige",
+    "lat": -2.468,
+    "lng": 99.058,
+    "source": "static"
+  },
+  {
+    "name": "Pelabuhan Ajibata",
+    "lat": -2.448,
+    "lng": 99.030,
+    "source": "static"
+  },
+  {
+    "name": "Pelabuhan Simanindo",
+    "lat": -2.520,
+    "lng": 99.037,
+    "source": "static"
+  },
+  {
+    "name": "Pelabuhan Tomok",
+    "lat": -2.510,
+    "lng": 99.000,
+    "source": "static"
+  },
+  {
+    "name": "Pelabuhan Tuk Tuk",
+    "lat": -2.535,
+    "lng": 98.980,
+    "source": "static"
+  }
+]
+

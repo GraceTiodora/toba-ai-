@@ -2,33 +2,20 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Logo from "./Logo";
 
-export default function Sidebar({ isOpen, onToggle, themeMode, onToggleTheme, gpsActive, location, onToggleGPS }) {
+export default function Sidebar({ isOpen, onToggle, themeMode, onToggleTheme, gpsActive, location, onRequestLocation }) {
   const [locating, setLocating] = useState(false);
   const currentPath = useLocation().pathname;
 
-  const handleEnableGPS = () => {
-    if (!navigator.geolocation) {
-      alert("Browser tidak mendukung geolokasi.");
-      return;
-    }
-
+  const handleEnableGPS = async () => {
     setLocating(true);
-
-    navigator.geolocation.getCurrentPosition(
-      (position) => {
-        onToggleGPS?.({
-          lat: position.coords.latitude,
-          lng: position.coords.longitude,
-        });
-        setLocating(false);
-      },
-      (error) => {
-        console.error("GPS error:", error);
-        alert("Gagal mendapatkan lokasi. Pastikan izin lokasi diaktifkan.");
-        setLocating(false);
-      },
-      { enableHighAccuracy: true, timeout: 10000 }
-    );
+    try {
+      await onRequestLocation?.();
+    } catch (error) {
+      console.error("GPS error:", error);
+      alert(error?.message || "Gagal mendapatkan lokasi. Pastikan izin lokasi diaktifkan.");
+    } finally {
+      setLocating(false);
+    }
   };
 
   const menuItems = [

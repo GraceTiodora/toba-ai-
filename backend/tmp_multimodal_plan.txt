@@ -1,0 +1,7 @@
+(MVP) Multimodal kapal:
+- Port candidates via Overpass (man_made pier/port, harbour, amenity ferry_terminal, etc.)
+- Build combinations: startPort x endPort (top K each)
+- driving segments via existing _osrm_route (driving) to/from ports
+- water segment duration = haversine(startPort,endPort)/speed_kmh * 60
+- total duration = d1 + water + d2; score = normalized duration/distance (reuse score formula simplified)
+- geometry for UI: concatenate road geometries; water geometry omitted or straight line between ports

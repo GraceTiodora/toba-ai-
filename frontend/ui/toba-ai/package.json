@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
     "frontend": "vite",
-    "backend": "set PYTHONPATH=../../../ && python -m uvicorn backend.app:app --reload",
+    "backend": "powershell -ExecutionPolicy Bypass -File run_backend.ps1",
     "build": "vite build",
     "preview": "vite preview"
   },
@@ -25,3 +25,4 @@
     "vite": "^5.4.0"
   }
 }
+

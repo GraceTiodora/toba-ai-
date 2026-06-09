@@ -1,0 +1,2331 @@
+[
+  {
+    "name": "Museum Huta Bolon Simanindo",
+    "type": "cultural",
+    "lat": 2.752375,
+    "lng": 98.744123,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #1"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 4.2,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.7,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Batak King Grave",
+    "type": "cultural",
+    "lat": 2.651358,
+    "lng": 98.860585,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #2"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 4.1,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Patung Sigale Gale",
+    "type": "nature",
+    "lat": 2.651854,
+    "lng": 98.860899,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #3"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 4.1,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.7,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Stone Chairs of Ambarita",
+    "type": "cultural",
+    "lat": 2.678824,
+    "lng": 98.836541,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #4"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 4.0,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Bolon Simanindo",
+    "type": "cultural",
+    "lat": 2.752302,
+    "lng": 98.744532,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #5"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 4.0,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Huta Siallagan",
+    "type": "cultural",
+    "lat": 2.678915,
+    "lng": 98.836473,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #6"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 4.0,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Ferry to Simanindo including vehicles",
+    "type": "nature",
+    "lat": 2.798298,
+    "lng": 98.788545,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #7"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 4.0,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "View on the lake",
+    "type": "viewpoint",
+    "lat": 2.815976,
+    "lng": 98.778486,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #8"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 4.0,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "Patung Yesus, Bukit Sibea-bea",
+    "type": "religious",
+    "lat": 2.550458,
+    "lng": 98.671947,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "07:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 20000,
+      "child": 10000,
+      "currency": "IDR"
+    },
+    "description": "Situs religius yang sakral dan bersejarah. Tempat spiritualitas dan kontemplasi dengan arsitektur religius yang mengesankan. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Makna spiritual yang dalam",
+      "Arsitektur religius megah",
+      "Suasana tenang dan damai",
+      "Lokasi #9"
+    ],
+    "best_time": "07:00-12:00",
+    "rating": 4.0,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Menara Tele",
+    "type": "viewpoint",
+    "lat": 2.55205,
+    "lng": 98.639939,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #10"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "Pelabuhan Simanindo",
+    "type": "nature",
+    "lat": 2.75436,
+    "lng": 98.745893,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #11"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Huta Raja",
+    "type": "cultural",
+    "lat": 2.663882,
+    "lng": 98.689099,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #12"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Batu Parhusipan Si Boru Pareme",
+    "type": "cultural",
+    "lat": 2.588453,
+    "lng": 98.632707,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #13"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Batu Hobon",
+    "type": "cultural",
+    "lat": 2.590126,
+    "lng": 98.629086,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #14"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Pulau Malau",
+    "type": "nature",
+    "lat": 2.758063,
+    "lng": 98.743681,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #15"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Beach",
+    "type": "beach",
+    "lat": 2.832213,
+    "lng": 98.527687,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 10000,
+      "child": 5000,
+      "currency": "IDR"
+    },
+    "description": "Pantai indah dengan pasir putih dan air jernih. Tempat sempurna untuk bersantai, berenang, dan menikmati keindahan laut. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pasir putih yang lembut",
+      "Air laut jernih",
+      "Aktivitas pantai seru",
+      "Lokasi #16"
+    ],
+    "best_time": "06:00-09:00 (pagi) dan 16:00-18:00 (sore)",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Air Terjun Sipisopiso",
+    "type": "nature",
+    "lat": 2.58,
+    "lng": 98.785,
+    "area": "Tobasa",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "description": "Air terjun tinggi dengan panorama menakjubkan di kawasan Danau Toba. Cocok untuk menikmati udara sejuk, foto pemandangan, dan kunjungan singkat di pagi atau sore hari.",
+    "highlights": [
+      "Panorama air terjun yang ikonik",
+      "Udara sejuk dan view alam terbuka",
+      "Cocok untuk foto dan short visit"
+    ],
+    "best_time": "06:00-09:00 atau 15:00-17:00",
+    "rating": 4.7,
+    "accessibility": 0.6,
+    "baseline_crowd": 0.5,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Pulau Silalahi Paropo",
+    "type": "camping",
+    "lat": 2.833054,
+    "lng": 98.52849,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "07:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 30000,
+      "child": 15000,
+      "currency": "IDR"
+    },
+    "description": "Area camping dengan fasilitas outdoor yang lengkap. Destinasi ideal untuk petualangan keluarga dan pengalaman mendekati alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Fasilitas camping lengkap",
+      "Alam yang asri",
+      "Aktivitas outdoor seru",
+      "Lokasi #17"
+    ],
+    "best_time": "07:00-18:00 (siang hari)",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear_night"
+    ]
+  },
+  {
+    "name": "Kebun Teh Bah Butong",
+    "type": "nature",
+    "lat": 2.85456,
+    "lng": 98.907161,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #18"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.9,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Museum Batak",
+    "type": "cultural",
+    "lat": 2.650791,
+    "lng": 98.86019,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #19"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Old grave ompu raja rosuhul sihaloho",
+    "type": "cultural",
+    "lat": 2.749414,
+    "lng": 98.750043,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #20"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Taman Getsemani",
+    "type": "nature",
+    "lat": 2.6933,
+    "lng": 98.818185,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #21"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Pantai Sibolazi",
+    "type": "beach",
+    "lat": 2.748449,
+    "lng": 98.751036,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 10000,
+      "child": 5000,
+      "currency": "IDR"
+    },
+    "description": "Pantai indah dengan pasir putih dan air jernih. Tempat sempurna untuk bersantai, berenang, dan menikmati keindahan laut. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pasir putih yang lembut",
+      "Air laut jernih",
+      "Aktivitas pantai seru",
+      "Lokasi #22"
+    ],
+    "best_time": "06:00-09:00 (pagi) dan 16:00-18:00 (sore)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Batu Sawan",
+    "type": "cultural",
+    "lat": 2.590043,
+    "lng": 98.646777,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #23"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Sopo Guru Tatea Bulan",
+    "type": "nature",
+    "lat": 2.591894,
+    "lng": 98.630613,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #24"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Open Stage",
+    "type": "nature",
+    "lat": 2.608527,
+    "lng": 98.69714,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #25"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Pantai Ancol Pangururan",
+    "type": "beach",
+    "lat": 2.606413,
+    "lng": 98.695365,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 10000,
+      "child": 5000,
+      "currency": "IDR"
+    },
+    "description": "Pantai indah dengan pasir putih dan air jernih. Tempat sempurna untuk bersantai, berenang, dan menikmati keindahan laut. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pasir putih yang lembut",
+      "Air laut jernih",
+      "Aktivitas pantai seru",
+      "Lokasi #26"
+    ],
+    "best_time": "06:00-09:00 (pagi) dan 16:00-18:00 (sore)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Latihan Paralayang",
+    "type": "nature",
+    "lat": 2.617746,
+    "lng": 98.871357,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #27"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Viewing platform",
+    "type": "nature",
+    "lat": 2.747739,
+    "lng": 98.750786,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #28"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Rustic lakeside picnic spot",
+    "type": "nature",
+    "lat": 2.563798,
+    "lng": 98.885971,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #29"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Bukit beta geopark",
+    "type": "nature",
+    "lat": 2.670491,
+    "lng": 98.848468,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #30"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Tugu Hariandja monument",
+    "type": "nature",
+    "lat": 2.468106,
+    "lng": 98.97823,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #31"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Toga sinaga",
+    "type": "nature",
+    "lat": 2.470954,
+    "lng": 98.822101,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #32"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Air Panas Hot Springs (lot of restaurants and hotels with hot spring swimming pools)",
+    "type": "nature",
+    "lat": 2.619214,
+    "lng": 98.674363,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #33"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Hike start/Bike parking",
+    "type": "cultural",
+    "lat": 2.59276,
+    "lng": 98.674751,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #34"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Aek Natonang",
+    "type": "nature",
+    "lat": 2.560289,
+    "lng": 98.886167,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #35"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Sunrise",
+    "type": "viewpoint",
+    "lat": 2.618406,
+    "lng": 98.871463,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #36"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "Air Mancur Menari Waterfront Pangururan",
+    "type": "nature",
+    "lat": 2.603835,
+    "lng": 98.699863,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #37"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.8,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Pantai Batu Hoda",
+    "type": "cultural",
+    "lat": 2.760111,
+    "lng": 98.724716,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #38"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Tano Ponggol",
+    "type": "nature",
+    "lat": 2.611332,
+    "lng": 98.691956,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #39"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Goa Maria",
+    "type": "nature",
+    "lat": 2.492182,
+    "lng": 98.808504,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #40"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Pantai Situngkir",
+    "type": "beach",
+    "lat": 2.702955,
+    "lng": 98.690032,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 10000,
+      "child": 5000,
+      "currency": "IDR"
+    },
+    "description": "Pantai indah dengan pasir putih dan air jernih. Tempat sempurna untuk bersantai, berenang, dan menikmati keindahan laut. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pasir putih yang lembut",
+      "Air laut jernih",
+      "Aktivitas pantai seru",
+      "Lokasi #41"
+    ],
+    "best_time": "06:00-09:00 (pagi) dan 16:00-18:00 (sore)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Rice Terraces",
+    "type": "nature",
+    "lat": 2.490924,
+    "lng": 98.962896,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #42"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Monkey bridge",
+    "type": "nature",
+    "lat": 2.692891,
+    "lng": 98.926718,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #43"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Nice view",
+    "type": "viewpoint",
+    "lat": 2.669114,
+    "lng": 98.850072,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #44"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "Ecovillage Silimalombu",
+    "type": "nature",
+    "lat": 2.557264,
+    "lng": 98.913215,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #45"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "tanjung unta",
+    "type": "nature",
+    "lat": 2.77202,
+    "lng": 98.808598,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #46"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "execution area",
+    "type": "nature",
+    "lat": 2.678631,
+    "lng": 98.836734,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #47"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "One Tree Hill",
+    "type": "viewpoint",
+    "lat": 2.873377,
+    "lng": 98.503246,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #48"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "Samto Aek Rangat",
+    "type": "nature",
+    "lat": 2.530627,
+    "lng": 98.733808,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #49"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Pantai Kasih",
+    "type": "beach",
+    "lat": 2.826509,
+    "lng": 98.526321,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 10000,
+      "child": 5000,
+      "currency": "IDR"
+    },
+    "description": "Pantai indah dengan pasir putih dan air jernih. Tempat sempurna untuk bersantai, berenang, dan menikmati keindahan laut. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pasir putih yang lembut",
+      "Air laut jernih",
+      "Aktivitas pantai seru",
+      "Lokasi #50"
+    ],
+    "best_time": "06:00-09:00 (pagi) dan 16:00-18:00 (sore)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Good place for swim and camp",
+    "type": "camping",
+    "lat": 2.834847,
+    "lng": 98.525909,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "07:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 30000,
+      "child": 15000,
+      "currency": "IDR"
+    },
+    "description": "Area camping dengan fasilitas outdoor yang lengkap. Destinasi ideal untuk petualangan keluarga dan pengalaman mendekati alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Fasilitas camping lengkap",
+      "Alam yang asri",
+      "Aktivitas outdoor seru",
+      "Lokasi #51"
+    ],
+    "best_time": "07:00-18:00 (siang hari)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear_night"
+    ]
+  },
+  {
+    "name": "Wonderful a view around Toba lake",
+    "type": "viewpoint",
+    "lat": 2.83153,
+    "lng": 98.762748,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #52"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "Pusat Informasi Toba Caldera UNESCO Global Geopark",
+    "type": "nature",
+    "lat": 2.593588,
+    "lng": 98.633625,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #53"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.7,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Stone Chairs",
+    "type": "cultural",
+    "lat": 2.676914,
+    "lng": 98.839631,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #54"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Tugu Jala Uden",
+    "type": "nature",
+    "lat": 2.678018,
+    "lng": 98.690875,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #55"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Kubah Lava Dasirik",
+    "type": "nature",
+    "lat": 2.591411,
+    "lng": 98.629501,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #56"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Batu Guru",
+    "type": "cultural",
+    "lat": 2.435488,
+    "lng": 98.915736,
+    "area": "Humbang Hasundutan",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Humbang Hasundutan, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #57"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Pantai Pasi Putih Parbaba",
+    "type": "beach",
+    "lat": 2.695565,
+    "lng": 98.689837,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 10000,
+      "child": 5000,
+      "currency": "IDR"
+    },
+    "description": "Pantai indah dengan pasir putih dan air jernih. Tempat sempurna untuk bersantai, berenang, dan menikmati keindahan laut. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pasir putih yang lembut",
+      "Air laut jernih",
+      "Aktivitas pantai seru",
+      "Lokasi #58"
+    ],
+    "best_time": "06:00-09:00 (pagi) dan 16:00-18:00 (sore)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Kuburan di atas pohon",
+    "type": "nature",
+    "lat": 2.648221,
+    "lng": 98.862545,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #59"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Hot springs",
+    "type": "nature",
+    "lat": 2.523159,
+    "lng": 98.742803,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #60"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Hadabuan Naisogop",
+    "type": "nature",
+    "lat": 2.589972,
+    "lng": 98.622352,
+    "area": "Toba Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Toba Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #61"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Simalem Resort",
+    "type": "nature",
+    "lat": 2.886236,
+    "lng": 98.504533,
+    "area": "Karo",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Karo, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #62"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Volleyball and soccer field",
+    "type": "nature",
+    "lat": 2.740662,
+    "lng": 98.763302,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #63"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Beautiful View",
+    "type": "viewpoint",
+    "lat": 2.600096,
+    "lng": 98.738923,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #64"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "information board",
+    "type": "cultural",
+    "lat": 2.679134,
+    "lng": 98.836256,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #65"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Edistigor Air Panas",
+    "type": "nature",
+    "lat": 2.617712,
+    "lng": 98.676623,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #66"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Huta Ginjang",
+    "type": "cultural",
+    "lat": 2.314576,
+    "lng": 98.970496,
+    "area": "Humbang Hasundutan",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Humbang Hasundutan, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #67"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Tugu",
+    "type": "cultural",
+    "lat": 2.679311,
+    "lng": 98.83615,
+    "area": "Simalungun",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Simalungun, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #68"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.6,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  },
+  {
+    "name": "Hotspring",
+    "type": "nature",
+    "lat": 2.619034,
+    "lng": 98.673874,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "18:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 35000,
+      "child": 20000,
+      "currency": "IDR"
+    },
+    "description": "Destinasi alam yang memukau dengan pemandangan spektakuler. Tempat ideal untuk hiking, fotografi, dan menikmati keindahan alam. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Pemandangan alam menakjubkan",
+      "Hiking trail yang menantang",
+      "Spot fotografi terbaik",
+      "Lokasi #69"
+    ],
+    "best_time": "06:00-08:00 (sunrise) dan 16:00-18:00 (sunset)",
+    "rating": 3.5,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy"
+    ]
+  },
+  {
+    "name": "Amazing viewpoint.",
+    "type": "viewpoint",
+    "lat": 2.629595,
+    "lng": 98.654034,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "06:00",
+      "close": "19:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 0,
+      "child": 0,
+      "currency": "IDR"
+    },
+    "description": "Titik pandang strategis dengan panorama luas. Lokasi terbaik untuk menikmati sunrise atau sunset yang memukau. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Panorama 360 derajat",
+      "Sunrise/sunset spektakuler",
+      "Spot foto yang ikonik",
+      "Lokasi #70"
+    ],
+    "best_time": "05:30-07:00 (sunrise) atau 17:00-19:00 (sunset)",
+    "rating": 3.5,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "clear"
+    ]
+  },
+  {
+    "name": "Parsaktian Pusuk Buhit",
+    "type": "cultural",
+    "lat": 2.601067,
+    "lng": 98.654628,
+    "area": "Samosir",
+    "operating_hours": {
+      "open": "08:00",
+      "close": "17:00",
+      "days": "Setiap hari"
+    },
+    "entrance_fee": {
+      "adult": 50000,
+      "child": 25000,
+      "currency": "IDR"
+    },
+    "description": "Situs budaya bersejarah dengan nilai heritage tinggi. Merupakan destinasi utama untuk memahami tradisi dan kebudayaan lokal. Terletak di Samosir, destinasi ini menawarkan pengalaman wisata yang tak terlupakan.",
+    "highlights": [
+      "Nilai sejarah dan budaya tinggi",
+      "Arsitektur tradisional",
+      "Edukasi budaya interaktif",
+      "Lokasi #71"
+    ],
+    "best_time": "09:00-12:00 dan 14:00-17:00",
+    "rating": 3.5,
+    "accessibility": 0.5,
+    "baseline_crowd": 0.4,
+    "weather_prefs": [
+      "sunny",
+      "cloudy",
+      "light_rain"
+    ]
+  }
+]

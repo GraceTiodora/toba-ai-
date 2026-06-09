@@ -1,4 +1,4 @@
-import { useState } from "react";
+import React from "react";
 
 export default function DestinationList({ data, onSelectDestination }) {
   if (!data?.destinations || data.destinations.length === 0) return null;
@@ -40,12 +40,7 @@ export default function DestinationList({ data, onSelectDestination }) {
     transition: "transform 0.2s ease, box-shadow 0.2s ease",
     display: "flex",
     flexDirection: "column",
-    cursor: "default",
-  };
-
-  const cardHoverStyle = {
-    transform: "translateY(-4px)",
-    boxShadow: "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05)",
+    cursor: "pointer",
   };
 
   const imageWrapStyle = {
@@ -196,54 +191,47 @@ export default function DestinationList({ data, onSelectDestination }) {
     borderRadius: "12px",
   };
 
-  const buttonStyle = {
-    marginTop: "auto",
-    padding: "10px 16px",
-    borderRadius: "10px",
-    border: "none",
-    background: "#3182ce",
-    color: "#fff",
-    fontWeight: "600",
-    fontSize: "0.9rem",
-    cursor: "pointer",
-    transition: "background 0.2s ease",
-    textAlign: "center",
-  };
-
-  const buttonHoverStyle = {
-    background: "#2b6cb0",
-  };
-
   return (
     <section style={sectionStyle}>
       <div style={headerStyle}>
         <h2 style={titleStyle}>🎯 Hasil Rekomendasi</h2>
-        <p style={subtitleStyle}>Top {destinations.length} destinasi berdasarkan cuaca, jarak, rating, dan keramaian</p>
+        <p style={subtitleStyle}>
+          Top {destinations.length} destinasi berdasarkan cuaca, jarak, rating, dan keramaian
+        </p>
       </div>
 
       <div style={gridStyle}>
         {destinations.map((d, i) => {
-          const [hovered, setHovered] = useState(false);
-          const [btnHovered, setBtnHovered] = useState(false);
-
+          const cardId = `${d?.name ?? "dest"}-${i}`;
           return (
             <div
-              key={i}
-              style={{
-                ...cardStyle,
-                ...(hovered ? cardHoverStyle : {}),
-                animationDelay: `${i * 0.06}s`,
+              key={cardId}
+              style={cardStyle}
+              role="button"
+              tabIndex={0}
+              onClick={() => onSelectDestination && onSelectDestination(d)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  onSelectDestination && onSelectDestination(d);
+                }
               }}
-              onMouseEnter={() => setHovered(true)}
-              onMouseLeave={() => setHovered(false)}
+              aria-label={`Pilih destinasi ${d.name}`}
             >
               <div style={imageWrapStyle}>
                 <img
-                  src={d.image || `/images/${d.name.toLowerCase().replace(/\s+/g, "").replace(/[^a-z0-9]/g, "")}.jpg`}
+                  src={
+                    d.image ||
+                    `/images/${d.name
+                      .toLowerCase()
+                      .replace(/\s+/g, "")
+                      .replace(/[^a-z0-9]/g, "")}.jpg`
+                  }
                   alt={d.name}
                   loading="lazy"
                   style={imgStyle}
-                  onError={(e) => { e.target.src = "/images/toba.jpg"; }}
+                  onError={(e) => {
+                    e.currentTarget.src = "/images/toba.jpg";
+                  }}
                 />
                 <div style={overlayStyle} />
                 <div style={rankBadgeStyle}>{i + 1}</div>
@@ -285,22 +273,12 @@ export default function DestinationList({ data, onSelectDestination }) {
                 {d.tags && d.tags.length > 0 && (
                   <div style={tagsStyle}>
                     {d.tags.slice(0, 4).map((tag, idx) => (
-                      <span key={idx} style={tagStyle}>{tag}</span>
+                      <span key={idx} style={tagStyle}>
+                        {tag}
+                      </span>
                     ))}
                   </div>
                 )}
-
-                <button
-                  style={{
-                    ...buttonStyle,
-                    ...(btnHovered ? buttonHoverStyle : {}),
-                  }}
-                  onMouseEnter={() => setBtnHovered(true)}
-                  onMouseLeave={() => setBtnHovered(false)}
-                  onClick={() => onSelectDestination && onSelectDestination(d)}
-                >
-                  Pilih Destinasi
-                </button>
               </div>
             </div>
           );
@@ -309,4 +287,3 @@ export default function DestinationList({ data, onSelectDestination }) {
     </section>
   );
 }
-

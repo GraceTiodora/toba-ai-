@@ -26,6 +26,7 @@ DANAU_TOBA_BBOX = {
 
 # OSM tourism tags -> our type mapping (base)
 TOURISM_TYPE_MAP = {
+
     "attraction": "nature",
     "viewpoint": "viewpoint",
     "museum": "cultural",

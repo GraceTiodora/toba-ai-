@@ -1,2 +1,162 @@
-[]
+[
+  {
+    "name": "Parapat",
+    "lat": 2.6609915,
+    "lng": 98.9303531,
+    "type": "city",
+    "area": "Danau Toba",
+    "rating": 4.2
+  },
+  {
+    "name": "Samosir",
+    "lat": 2.6807664,
+    "lng": 98.8370103,
+    "type": "island",
+    "area": "Samosir",
+    "rating": 4.5
+  },
+  {
+    "name": "Museum Huta Bolon Simanindo",
+    "lat": 2.7953085,
+    "lng": 98.7858565,
+    "type": "museum",
+    "area": "Samosir",
+    "rating": 4.3
+  },
+  {
+    "name": "Tiga Raja Harbor",
+    "lat": 2.6609915,
+    "lng": 98.9303531,
+    "type": "port",
+    "area": "Parapat",
+    "rating": 4.0
+  },
+  {
+    "name": "Ukit Holbugh",
+    "lat": 2.7100,
+    "lng": 98.8200,
+    "type": "nature",
+    "area": "Samosir",
+    "rating": 4.4,
+    "description": "Spot alam dengan pemandangan danau"
+  },
+  {
+    "name": "Pusuk Buhit",
+    "lat": 2.7350,
+    "lng": 98.8450,
+    "type": "nature",
+    "area": "Samosir",
+    "rating": 4.6,
+    "description": "Taman bukit dengan jalur trekking"
+  },
+  {
+    "name": "Huta Raja",
+    "lat": 2.7200,
+    "lng": 98.8100,
+    "type": "cultural",
+    "area": "Samosir",
+    "rating": 4.5,
+    "description": "Desa adat dengan arsitektur tradisional"
+  },
+  {
+    "name": "Rumah Makan Samosir Sedap",
+    "lat": 2.6850,
+    "lng": 98.8350,
+    "type": "restaurant",
+    "area": "Samosir",
+    "rating": 4.2,
+    "price_range": 50000,
+    "cuisine": "Batak",
+    "description": "Restoran tradisional Batak"
+  },
+  {
+    "name": "Warung Makan Tepi Danau",
+    "lat": 2.6900,
+    "lng": 98.8400,
+    "type": "restaurant",
+    "area": "Samosir",
+    "rating": 4.1,
+    "price_range": 35000,
+    "cuisine": "Lokal",
+    "description": "Warung pinggir danau dengan pemandangan"
+  },
+  {
+    "name": "Cafe Danau View",
+    "lat": 2.6800,
+    "lng": 98.8300,
+    "type": "restaurant",
+    "area": "Samosir",
+    "rating": 4.3,
+    "price_range": 45000,
+    "cuisine": "Kafe",
+    "description": "Kafe modern dengan view danau"
+  },
+  {
+    "name": "Rumah Makan Pulau Indah",
+    "lat": 2.7100,
+    "lng": 98.8250,
+    "type": "restaurant",
+    "area": "Samosir",
+    "rating": 4.0,
+    "price_range": 55000,
+    "cuisine": "Seafood",
+    "description": "Spesialis seafood segar"
+  },
+  {
+    "name": "Nasi Goreng Samosir",
+    "lat": 2.6950,
+    "lng": 98.8380,
+    "type": "restaurant",
+    "area": "Samosir",
+    "rating": 3.9,
+    "price_range": 25000,
+    "cuisine": "Lokal",
+    "description": "Warung nasi goreng favoritkan"
+  },
+  {
+    "name": "Air Terjun Sipisopiso",
+    "lat": 2.5800,
+    "lng": 98.7850,
+    "type": "nature",
+    "area": "Tobasa",
+    "rating": 4.7,
+    "description": "Air terjun tertinggi dengan pemandangan menakjubkan"
+  },
+  {
+    "name": "Berastagi Market",
+    "lat": 2.9683,
+    "lng": 98.5183,
+    "type": "market",
+    "area": "Berastagi",
+    "rating": 4.1,
+    "description": "Pasar tradisional dengan buah-buahan segar"
+  },
+  {
+    "name": "Karo Museum",
+    "lat": 2.9500,
+    "lng": 98.5300,
+    "type": "museum",
+    "area": "Berastagi",
+    "rating": 4.2,
+    "description": "Museum budaya Karo"
+  },
+  {
+    "name": "Tip Top Parapat",
+    "lat": 2.1896,
+    "lng": 98.6743,
+    "type": "nature",
+    "area": "Medan",
+    "rating": 3.8,
+    "description": "Taman kota di Medan"
+  },
+  {
+    "name": "Merdeka Field",
+    "lat": 2.2056,
+    "lng": 98.6700,
+    "type": "cultural",
+    "area": "Medan",
+    "rating": 4.0,
+    "description": "Lapangan bersejarah di pusat Medan"
+  }
+]
 

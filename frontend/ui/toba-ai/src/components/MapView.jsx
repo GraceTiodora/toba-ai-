@@ -28,7 +28,7 @@ const endIcon = new L.Icon({
   shadowSize: [41, 41],
 });
 
-export default function MapView({ route, startCoords, endCoords }) {
+export default function MapView({ route, startCoords, endCoords, activeMode, ferryRoute }) {
   let routeCoordinates = [];
 
   if (route) {
@@ -81,7 +81,7 @@ export default function MapView({ route, startCoords, endCoords }) {
       <MapContainer
         center={[centerLat, centerLng]}
         zoom={zoom}
-        style={{ height: "240px", width: "100%", backgroundColor: "#f0f0f0" }}
+        style={{ height: "340px", width: "100%", backgroundColor: "#f0f0f0" }}
         key={`map-${centerLat}-${centerLng}`}
       >
         <TileLayer
@@ -94,9 +94,10 @@ export default function MapView({ route, startCoords, endCoords }) {
         {validCoordinates.length > 1 && (
           <Polyline
             positions={validCoordinates}
-            color="#1fb7b7"
-            weight={5}
-            opacity={0.9}
+            color={activeMode === "kapal" ? "#1f78ff" : "#1fb7b7"}
+            weight={activeMode === "kapal" ? 4 : 5}
+            opacity={0.95}
+            dashArray={activeMode === "kapal" ? "6,8" : null}
             lineCap="round"
             lineJoin="round"
           />
@@ -111,6 +112,18 @@ export default function MapView({ route, startCoords, endCoords }) {
         {endCoords && typeof endCoords.lat === "number" && typeof endCoords.lng === "number" && (
           <Marker position={[endCoords.lat, endCoords.lng]} icon={endIcon}>
             <Popup>🏁 Tujuan</Popup>
+          </Marker>
+        )}
+
+        {/* Ferry port markers when kapal mode */}
+        {activeMode === "kapal" && ferryRoute && ferryRoute.start_port && (
+          <Marker position={[ferryRoute.start_port.lat, ferryRoute.start_port.lng]}>
+            <Popup>🚢 {ferryRoute.start_port.name}</Popup>
+          </Marker>
+        )}
+        {activeMode === "kapal" && ferryRoute && ferryRoute.end_port && (
+          <Marker position={[ferryRoute.end_port.lat, ferryRoute.end_port.lng]}>
+            <Popup>🚢 {ferryRoute.end_port.name}</Popup>
           </Marker>
         )}
       </MapContainer>

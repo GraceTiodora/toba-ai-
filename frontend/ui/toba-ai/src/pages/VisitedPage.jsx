@@ -96,7 +96,7 @@ export default function VisitedPage() {
 
       {uniqueVisited.length === 0 && (
         <div className="favorites-empty">
-          <div className="empty-icon">🗺️</div>
+          <div className="empty-icon">🧭</div>
           <h3>Belum ada riwayat kunjungan</h3>
           <p>Mulai pilih destinasi dari chat AI Toba, lalu datang kembali ke sini!</p>
           <Link to="/" className="empty-cta">
@@ -107,4 +107,3 @@ export default function VisitedPage() {
     </div>
   );
 }
-

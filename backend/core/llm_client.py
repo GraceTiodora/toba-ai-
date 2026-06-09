@@ -11,7 +11,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 API_KEY = os.getenv("OPENAI_API_KEY")
+API_KEY_FALLBACK = os.getenv("OPENAI_API_KEY_FALLBACK")
 URL = "https://api.openai.com/v1/chat/completions"
+
 
 # ========================
 # CACHE CONFIG
@@ -81,13 +83,18 @@ Jelaskan secara natural, singkat, dan meyakinkan kenapa lokasi ini dipilih.
 Gunakan bahasa santai tapi tetap profesional.
 """
 
+    api_key = API_KEY or API_KEY_FALLBACK
+    if not api_key:
+        return fallback_reasoning(data)
+
     try:
         res = requests.post(
             URL,
             headers={
-                "Authorization": f"Bearer {API_KEY}",
+                "Authorization": f"Bearer {api_key}",
                 "Content-Type": "application/json"
             },
+
             json={
                 "model": "gpt-4o-mini",
                 "messages": [
